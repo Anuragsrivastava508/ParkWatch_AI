@@ -1,24 +1,30 @@
 "use client"
 
 import React, { useEffect, useState } from "react"
-import { ShieldAlert, BarChart3, TrendingUp, Clock } from "lucide-react"
+import { ShieldAlert, Clock, TrendingUp, AlertTriangle, RefreshCw } from "lucide-react"
 
 import { Card, CardHeader, CardContent, CardTitle, CardDescription } from "@/components/ui/card"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { Badge } from "@/components/ui/badge"
+import { Button } from "@/components/ui/button"
+import { PageHeader, InfoPanel } from "@/components/page-header"
 import { ParkWatchApi, MOCK_STATIONS } from "@/services/api"
+import { ChartTooltip, CHART_COLORS } from "@/components/chart-utils"
+import { useTheme } from "@/components/theme-provider"
 
-// Recharts imports
-import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from "recharts"
+import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, Legend, Cell } from "recharts"
 
 export default function PoliceStationPerformancePage() {
+  const { theme } = useTheme()
   const [stations, setStations] = useState(MOCK_STATIONS)
   const [loading, setLoading] = useState(false)
+
+  const gridColor = theme === "dark" ? "#1e293b" : "#f1f5f9"
+  const axisColor = theme === "dark" ? "#64748b" : "#94a3b8"
 
   const loadStations = async () => {
     setLoading(true)
     try {
-      // Simulate endpoint fetch or fall back to mock data
       await new Promise(resolve => setTimeout(resolve, 300))
       setStations(MOCK_STATIONS)
     } catch (e) {
@@ -32,112 +38,140 @@ export default function PoliceStationPerformancePage() {
     loadStations()
   }, [])
 
+  const topStation = stations[0]
+  const overloadedCount = stations.filter(s => s.avg_delay >= 24).length
+
   return (
-    <div className="space-y-6">
-      
-      {/* Title */}
-      <div>
-        <h2 className="text-xl font-bold tracking-tight text-foreground font-mono">
-          PRECINCT PERFORMANCE HEALTH
-        </h2>
-        <p className="text-xs text-muted-foreground">
-          Leaderboard and response delay metrics tracking across traffic police station jurisdictions.
-        </p>
+    <div className="space-y-6 max-w-7xl mx-auto pb-12">
+
+      <PageHeader
+        badge="Precinct Health"
+        title="Which areas need help first?"
+        description="Compare violation volumes and response times across police jurisdictions — so you know where to send patrol units."
+        action={
+          <Button variant="outline" size="sm" onClick={loadStations} className="text-xs hover:border-indigo-500 hover:text-indigo-600">
+            <RefreshCw className={`h-3.5 w-3.5 mr-1.5 ${loading ? "animate-spin" : ""}`} />
+            Refresh
+          </Button>
+        }
+      />
+
+      {/* Quick stats row */}
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <InfoPanel label="Precincts tracked" value={stations.length} icon={ShieldAlert} />
+        <InfoPanel label="Overloaded zones" value={overloadedCount} sub="Response delay ≥ 24 min" icon={AlertTriangle} accent="red" />
+        <InfoPanel label="Total active backlog" value={stations.reduce((a, s) => a + s.active, 0).toLocaleString()} icon={TrendingUp} accent="amber" />
+        <InfoPanel label="Fastest response" value={`${Math.min(...stations.map(s => s.avg_delay)).toFixed(1)} min`} icon={Clock} accent="teal" />
       </div>
 
-      {/* Main Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        
-        {/* Chart Card */}
-        <Card className="lg:col-span-2">
+
+        {/* Chart */}
+        <Card className="lg:col-span-2 border-border bg-card overflow-hidden">
           <CardHeader>
-            <CardTitle className="text-sm font-bold font-mono">VIOLATIONS BY JURISDICTION</CardTitle>
-            <CardDescription className="text-xs">Precinct volumes mapping active backlog loads</CardDescription>
+            <CardTitle className="text-sm font-bold text-foreground">Violations by jurisdiction</CardTitle>
+            <CardDescription className="text-xs">Total offences vs unresolved active backlog per precinct</CardDescription>
           </CardHeader>
           <CardContent className="h-80">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={stations} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
-                <XAxis dataKey="station" stroke="#94a3b8" fontSize={11} tickLine={false} />
-                <YAxis stroke="#94a3b8" fontSize={11} tickLine={false} />
-                <CartesianGrid stroke="#f2f6f4" strokeDasharray="3 3" vertical={false} />
-                <Tooltip 
-                  contentStyle={{ backgroundColor: "#ffffff", borderColor: "#dcfce7", borderRadius: "14px", boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.03)" }}
-                  labelStyle={{ color: "#475569", fontFamily: "monospace" }}
-                />
-                <Bar dataKey="count" fill="#059669" radius={[4, 4, 0, 0]} name="Total Offences" />
-                <Bar dataKey="active" fill="#ea580c" radius={[4, 4, 0, 0]} name="Active Backlog" />
+                <XAxis dataKey="station" stroke={axisColor} fontSize={11} tickLine={false} />
+                <YAxis stroke={axisColor} fontSize={11} tickLine={false} />
+                <CartesianGrid stroke={gridColor} strokeDasharray="3 3" vertical={false} />
+                <Tooltip content={<ChartTooltip theme={theme} />} />
+                <Legend wrapperStyle={{ fontSize: "11px", paddingTop: "8px" }} />
+                <Bar dataKey="count" fill={CHART_COLORS.primary} radius={[6, 6, 0, 0]} name="Total Offences">
+                  {stations.map((_, i) => (
+                    <Cell key={i} fill={CHART_COLORS.primary} opacity={0.85} />
+                  ))}
+                </Bar>
+                <Bar dataKey="active" fill={CHART_COLORS.accent} radius={[6, 6, 0, 0]} name="Active Backlog">
+                  {stations.map((_, i) => (
+                    <Cell key={i} fill={CHART_COLORS.accent} />
+                  ))}
+                </Bar>
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
         </Card>
 
-        {/* Side KPI Summary Card */}
-        <Card className="flex flex-col justify-between border border-emerald-100/60 shadow-xs bg-white">
-          <CardHeader>
-            <div className="flex items-center space-x-2">
-              <ShieldAlert className="h-4.5 w-4.5 text-emerald-800" />
-              <CardTitle className="text-sm font-bold font-mono text-slate-850">CRITICAL INCIDENT SECTOR</CardTitle>
+        {/* Critical sector — theme-aware, NOT white */}
+        <Card className="flex flex-col justify-between border-border bg-card overflow-hidden relative">
+          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-red-500 via-orange-500 to-amber-500" />
+          <CardHeader className="pt-6">
+            <div className="flex items-center gap-2">
+              <div className="p-2 rounded-xl bg-red-500/10">
+                <ShieldAlert className="h-4 w-4 text-red-500" />
+              </div>
+              <div>
+                <CardTitle className="text-sm font-bold text-foreground">Highest backlog zone</CardTitle>
+                <CardDescription className="text-xs">Jurisdiction needing immediate attention</CardDescription>
+              </div>
             </div>
-            <CardDescription className="text-xs">Jurisdiction with highest active backlog</CardDescription>
           </CardHeader>
-          <CardContent className="space-y-4 flex-1 flex flex-col justify-center">
-            <div className="space-y-1">
-              <span className="text-xs font-mono text-slate-400 uppercase font-bold">Highest Backlog Precinct</span>
-              <h3 className="text-2xl font-mono font-bold text-slate-800">{stations[0]?.station || "N/A"}</h3>
-              <p className="text-xs text-slate-500 leading-relaxed font-sans">
-                Requires immediate asset reallocation. Average warden dispatch response times exceed standard SLAs by 10 minutes.
+          <CardContent className="space-y-4 flex-1 flex flex-col justify-center pb-6">
+            <div className="space-y-2">
+              <span className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">Top priority precinct</span>
+              <h3 className="text-2xl font-bold text-foreground">{topStation?.station || "N/A"}</h3>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                Patrol response times here exceed SLA by ~10 minutes. Reallocating warden units could reduce intersection blockages quickly.
               </p>
             </div>
-            
-            <div className="p-3 bg-emerald-50/15 rounded-xl border border-emerald-100/60 space-y-1">
-              <div className="flex justify-between items-center text-xs font-mono">
-                <span className="text-slate-500">Active Load:</span>
-                <span className="text-emerald-800 font-bold">{stations[0]?.active || 0} incidents</span>
-              </div>
-              <div className="flex justify-between items-center text-xs font-mono">
-                <span className="text-slate-500">Response Delay:</span>
-                <span className="text-slate-800 font-semibold">{stations[0]?.avg_delay || 0} mins</span>
-              </div>
+
+            <div className="grid grid-cols-2 gap-2">
+              <InfoPanel
+                label="Active load"
+                value={`${topStation?.active?.toLocaleString() || 0}`}
+                sub="open incidents"
+                accent="red"
+              />
+              <InfoPanel
+                label="Avg delay"
+                value={`${topStation?.avg_delay?.toFixed(1) || 0} min`}
+                sub="response time"
+                accent="amber"
+              />
             </div>
           </CardContent>
         </Card>
-
       </div>
 
-      {/* Station Leaderboard Grid */}
-      <Card>
+      {/* Leaderboard */}
+      <Card className="border-border bg-card overflow-hidden">
         <CardHeader>
-          <CardTitle className="text-sm font-bold font-mono">PRECINCT LEADERBOARD</CardTitle>
-          <CardDescription className="text-xs">Jurisdictions ranked by violation volume and response efficiency</CardDescription>
+          <CardTitle className="text-sm font-bold text-foreground">Precinct leaderboard</CardTitle>
+          <CardDescription className="text-xs">Ranked by violation volume — green means healthy response times, red means overloaded</CardDescription>
         </CardHeader>
-        <CardContent>
+        <CardContent className="p-0 overflow-x-auto">
           <Table>
             <TableHeader>
-              <TableRow>
-                <TableHead className="font-mono">Rank</TableHead>
-                <TableHead className="font-mono">Precinct Name</TableHead>
-                <TableHead className="font-mono">Total Violations Registered</TableHead>
-                <TableHead className="font-mono">Active Backlog</TableHead>
-                <TableHead className="font-mono">Avg Response Delay</TableHead>
-                <TableHead className="text-right font-mono">Status</TableHead>
+              <TableRow className="border-b border-border bg-muted/30">
+                <TableHead className="text-xs pl-4">Rank</TableHead>
+                <TableHead className="text-xs">Precinct</TableHead>
+                <TableHead className="text-xs">Total violations</TableHead>
+                <TableHead className="text-xs">Active backlog</TableHead>
+                <TableHead className="text-xs">Response delay</TableHead>
+                <TableHead className="text-right text-xs pr-4">Health</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
               {stations.map((row) => {
                 const isCrit = row.avg_delay >= 24.0
                 return (
-                  <TableRow key={row.station}>
-                    <TableCell className="font-mono font-bold text-primary">#{row.rank}</TableCell>
-                    <TableCell className="font-semibold text-foreground">{row.station}</TableCell>
-                    <TableCell className="font-mono">{row.count.toLocaleString()}</TableCell>
-                    <TableCell className="font-mono font-semibold text-red-400">{row.active.toLocaleString()}</TableCell>
-                    <TableCell className="font-mono flex items-center space-x-1">
-                      <Clock className={`h-3.5 w-3.5 ${isCrit ? 'text-red-500' : 'text-slate-400'}`} />
-                      <span className={isCrit ? 'text-red-500 font-bold' : ''}>{row.avg_delay.toFixed(1)}m</span>
+                  <TableRow key={row.station} className="hover:bg-muted/30 transition-colors">
+                    <TableCell className="font-mono font-bold text-indigo-600 dark:text-indigo-400 pl-4">#{row.rank}</TableCell>
+                    <TableCell className="font-semibold text-foreground text-sm">{row.station}</TableCell>
+                    <TableCell className="font-mono text-sm">{row.count.toLocaleString()}</TableCell>
+                    <TableCell className="font-mono font-semibold text-red-500">{row.active.toLocaleString()}</TableCell>
+                    <TableCell>
+                      <div className="flex items-center gap-1.5 font-mono text-sm">
+                        <Clock className={`h-3.5 w-3.5 ${isCrit ? "text-red-500" : "text-muted-foreground"}`} />
+                        <span className={isCrit ? "text-red-500 font-bold" : "text-foreground"}>{row.avg_delay.toFixed(1)}m</span>
+                      </div>
                     </TableCell>
-                    <TableCell className="text-right">
+                    <TableCell className="text-right pr-4">
                       <Badge variant={isCrit ? "destructive" : "success"}>
-                        {isCrit ? "OVERLOADED" : "HEALTHY"}
+                        {isCrit ? "Overloaded" : "Healthy"}
                       </Badge>
                     </TableCell>
                   </TableRow>
@@ -147,7 +181,6 @@ export default function PoliceStationPerformancePage() {
           </Table>
         </CardContent>
       </Card>
-
     </div>
   )
 }

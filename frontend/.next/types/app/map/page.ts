@@ -1,4 +1,4 @@
-// File: D:\GridLock Filpkart\pr back anti\frontend\app\map\page.jsx
+// File: D:\ParkWatchAI\frontend\app\map\page.jsx
 import * as entry from '../../../../app/map/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

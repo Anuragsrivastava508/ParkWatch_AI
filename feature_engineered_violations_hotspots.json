@@ -157,8 +157,8 @@
       "longitude": 77.65808545684271
     },
     "violation_count": 1232,
-    "density_score": 1116682.7462397274,
-    "cluster_size_km2": 0.0011032676954565541,
+    "density_score": 1116682.7462397127,
+    "cluster_size_km2": 0.0011032676954565686,
     "polygon_vertices": [
       [
         12.9713387,
@@ -284,7 +284,7 @@
     },
     "violation_count": 104,
     "density_score": 1040000.0,
-    "cluster_size_km2": 6.692822810889269e-06,
+    "cluster_size_km2": 6.692822810889751e-06,
     "polygon_vertices": [
       [
         12.939161,
@@ -414,7 +414,7 @@
     },
     "violation_count": 63,
     "density_score": 630000.0,
-    "cluster_size_km2": 7.080352407372629e-05,
+    "cluster_size_km2": 7.080352407372447e-05,
     "polygon_vertices": [
       [
         12.906572277939109,
@@ -575,7 +575,7 @@
     },
     "violation_count": 46,
     "density_score": 460000.0,
-    "cluster_size_km2": 3.512300819561904e-05,
+    "cluster_size_km2": 3.512300819561909e-05,
     "polygon_vertices": [
       [
         12.9309881,
@@ -629,8 +629,8 @@
       "longitude": 77.54212892901704
     },
     "violation_count": 27,
-    "density_score": 221664.2866167417,
-    "cluster_size_km2": 0.0001218058191154766,
+    "density_score": 221664.28661674185,
+    "cluster_size_km2": 0.00012180581911547651,
     "polygon_vertices": [
       [
         12.9188633,
@@ -743,8 +743,8 @@
       "longitude": 77.69312154625602
     },
     "violation_count": 5544,
-    "density_score": 8830.204200516813,
-    "cluster_size_km2": 0.6278450502509921,
+    "density_score": 8830.204200515975,
+    "cluster_size_km2": 0.6278450502510518,
     "polygon_vertices": [
       [
         13.0145364,
@@ -917,7 +917,7 @@
     },
     "violation_count": 5,
     "density_score": 41932.80300284403,
-    "cluster_size_km2": 0.00011923839194963624,
+    "cluster_size_km2": 0.00011923839194963623,
     "polygon_vertices": [
       [
         12.9959438,
@@ -967,8 +967,8 @@
       "longitude": 77.62605123404256
     },
     "violation_count": 47,
-    "density_score": 99505.75610857375,
-    "cluster_size_km2": 0.00047233448433593,
+    "density_score": 99505.75610857365,
+    "cluster_size_km2": 0.0004723344843359305,
     "polygon_vertices": [
       [
         13.0687933,
@@ -1030,8 +1030,8 @@
       "longitude": 77.56491820714287
     },
     "violation_count": 14,
-    "density_score": 677.5922197427716,
-    "cluster_size_km2": 0.020661394260569725,
+    "density_score": 677.5922197427715,
+    "cluster_size_km2": 0.02066139426056973,
     "polygon_vertices": [
       [
         12.9246365,
@@ -1081,8 +1081,8 @@
       "longitude": 77.61783318251798
     },
     "violation_count": 139,
-    "density_score": 5696.078525991985,
-    "cluster_size_km2": 0.02440275346727121,
+    "density_score": 5696.078525991987,
+    "cluster_size_km2": 0.024402753467271204,
     "polygon_vertices": [
       [
         13.1453902,
@@ -1160,8 +1160,8 @@
       "longitude": 77.55915057499999
     },
     "violation_count": 12,
-    "density_score": 4214.853638525671,
-    "cluster_size_km2": 0.00284707395063842,
+    "density_score": 4214.85363852567,
+    "cluster_size_km2": 0.0028470739506384203,
     "polygon_vertices": [
       [
         13.0580692,
@@ -1215,8 +1215,8 @@
       "longitude": 77.51039883333334
     },
     "violation_count": 15,
-    "density_score": 14739.533280438345,
-    "cluster_size_km2": 0.0010176713003462149,
+    "density_score": 14739.533280438342,
+    "cluster_size_km2": 0.001017671300346215,
     "polygon_vertices": [
       [
         12.968485,
@@ -1333,8 +1333,8 @@
       "longitude": 77.62711825670101
     },
     "violation_count": 97,
-    "density_score": 37256.07586871247,
-    "cluster_size_km2": 0.0026036021706048835,
+    "density_score": 37256.0758687125,
+    "cluster_size_km2": 0.0026036021706048814,
     "polygon_vertices": [
       [
         13.0459644,
@@ -1455,8 +1455,8 @@
       "longitude": 77.73114520970574
     },
     "violation_count": 109,
-    "density_score": 173431.83655206638,
-    "cluster_size_km2": 0.0006284889912197687,
+    "density_score": 173431.83655205835,
+    "cluster_size_km2": 0.0006284889912197977,
     "polygon_vertices": [
       [
         12.9560293,
@@ -1652,8 +1652,8 @@
       "longitude": 77.59933732899832
     },
     "violation_count": 842,
-    "density_score": 145008.658776409,
-    "cluster_size_km2": 0.0058065498095413205,
+    "density_score": 145008.6587764032,
+    "cluster_size_km2": 0.005806549809541553,
     "polygon_vertices": [
       [
         13.096201,
@@ -1736,7 +1736,7 @@
     },
     "violation_count": 30,
     "density_score": 300000.0,
-    "cluster_size_km2": 4.265402253853388e-05,
+    "cluster_size_km2": 4.265402253853391e-05,
     "polygon_vertices": [
       [
         12.8543803,
@@ -1794,8 +1794,8 @@
       "longitude": 77.66238230685238
     },
     "violation_count": 937,
-    "density_score": 1990.0062099968213,
-    "cluster_size_km2": 0.4708528020128624,
+    "density_score": 1990.0062099968222,
+    "cluster_size_km2": 0.47085280201286217,
     "polygon_vertices": [
       [
         12.9895707,
@@ -1857,8 +1857,8 @@
       "longitude": 77.67582984625
     },
     "violation_count": 80,
-    "density_score": 347641.8525664079,
-    "cluster_size_km2": 0.0002301218895521738,
+    "density_score": 347641.8525664072,
+    "cluster_size_km2": 0.00023012188955217426,
     "polygon_vertices": [
       [
         12.8950867,
@@ -2030,8 +2030,8 @@
       "longitude": 77.75027977368421
     },
     "violation_count": 228,
-    "density_score": 256729.33344197404,
-    "cluster_size_km2": 0.0008880948543869162,
+    "density_score": 256729.33344198036,
+    "cluster_size_km2": 0.0008880948543868944,
     "polygon_vertices": [
       [
         13.0472124,
@@ -2097,8 +2097,8 @@
       "longitude": 77.64619151616868
     },
     "violation_count": 937,
-    "density_score": 120095.54082476051,
-    "cluster_size_km2": 0.0078021214906491805,
+    "density_score": 120095.5408247623,
+    "cluster_size_km2": 0.007802121490649064,
     "polygon_vertices": [
       [
         13.1924238,
@@ -2228,7 +2228,7 @@
     },
     "violation_count": 10,
     "density_score": 100000.0,
-    "cluster_size_km2": 7.105427357601002e-21,
+    "cluster_size_km2": 0.0,
     "polygon_vertices": [
       [
         12.9378983,
@@ -2274,8 +2274,8 @@
       "longitude": 77.62652933448275
     },
     "violation_count": 29,
-    "density_score": 16584.315425576533,
-    "cluster_size_km2": 0.001748640161249939,
+    "density_score": 16584.31542557653,
+    "cluster_size_km2": 0.0017486401612499395,
     "polygon_vertices": [
       [
         13.1608008,
@@ -2341,8 +2341,8 @@
       "longitude": 77.5001855764706
     },
     "violation_count": 51,
-    "density_score": 295362.09236873605,
-    "cluster_size_km2": 0.00017266941600728694,
+    "density_score": 295362.09236873564,
+    "cluster_size_km2": 0.00017266941600728718,
     "polygon_vertices": [
       [
         12.9170516,
@@ -2400,8 +2400,8 @@
       "longitude": 77.5889281702944
     },
     "violation_count": 4601,
-    "density_score": 197184.90920300205,
-    "cluster_size_km2": 0.0233334286005795,
+    "density_score": 197184.9092037576,
+    "cluster_size_km2": 0.023333428600490095,
     "polygon_vertices": [
       [
         13.0186783,
@@ -2495,8 +2495,8 @@
       "longitude": 77.64450379999998
     },
     "violation_count": 229,
-    "density_score": 243218.7621835164,
-    "cluster_size_km2": 0.0009415392050520022,
+    "density_score": 243218.76218350886,
+    "cluster_size_km2": 0.0009415392050520314,
     "polygon_vertices": [
       [
         12.90572,
@@ -2601,8 +2601,8 @@
       "longitude": 77.54846164111106
     },
     "violation_count": 90,
-    "density_score": 29292.374331192772,
-    "cluster_size_km2": 0.0030724720018397785,
+    "density_score": 29292.37433119305,
+    "cluster_size_km2": 0.0030724720018397494,
     "polygon_vertices": [
       [
         13.0455748,
@@ -2735,8 +2735,8 @@
       "longitude": 77.62132679999999
     },
     "violation_count": 9,
-    "density_score": 49463.07363615694,
-    "cluster_size_km2": 0.00018195391710193083,
+    "density_score": 49463.07363615692,
+    "cluster_size_km2": 0.00018195391710193088,
     "polygon_vertices": [
       [
         13.0534872,
@@ -2786,8 +2786,8 @@
       "longitude": 77.63003225751767
     },
     "violation_count": 10041,
-    "density_score": 3815.063943196201,
-    "cluster_size_km2": 2.631934916296005,
+    "density_score": 3815.0639431989657,
+    "cluster_size_km2": 2.6319349162940977,
     "polygon_vertices": [
       [
         12.9454017,
@@ -3027,8 +3027,8 @@
       "longitude": 77.64806567218797
     },
     "violation_count": 21,
-    "density_score": 17220.979010984174,
-    "cluster_size_km2": 0.0012194428659721046,
+    "density_score": 17220.979010984167,
+    "cluster_size_km2": 0.001219442865972105,
     "polygon_vertices": [
       [
         12.9871146,
@@ -3082,8 +3082,8 @@
       "longitude": 77.64609801654316
     },
     "violation_count": 1947,
-    "density_score": 21511.80138618958,
-    "cluster_size_km2": 0.09050845928923273,
+    "density_score": 21511.801386189694,
+    "cluster_size_km2": 0.09050845928923226,
     "polygon_vertices": [
       [
         12.8401217,
@@ -3212,8 +3212,8 @@
       "longitude": 77.62113790000001
     },
     "violation_count": 115,
-    "density_score": 5672.584945812825,
-    "cluster_size_km2": 0.02027294453913579,
+    "density_score": 5672.584945812841,
+    "cluster_size_km2": 0.02027294453913573,
     "polygon_vertices": [
       [
         13.0032021,
@@ -3346,8 +3346,8 @@
       "longitude": 77.65745046896558
     },
     "violation_count": 116,
-    "density_score": 192877.82829359642,
-    "cluster_size_km2": 0.0006014169748086656,
+    "density_score": 192877.82829359683,
+    "cluster_size_km2": 0.0006014169748086643,
     "polygon_vertices": [
       [
         12.851153,
@@ -3413,8 +3413,8 @@
       "longitude": 77.62911893157894
     },
     "violation_count": 19,
-    "density_score": 21347.67660185623,
-    "cluster_size_km2": 0.0008900265988827985,
+    "density_score": 21347.676601856234,
+    "cluster_size_km2": 0.0008900265988827984,
     "polygon_vertices": [
       [
         12.9169682,
@@ -3464,8 +3464,8 @@
       "longitude": 77.58038240243904
     },
     "violation_count": 41,
-    "density_score": 11252.953907383815,
-    "cluster_size_km2": 0.0036434877755161833,
+    "density_score": 11252.953907383826,
+    "cluster_size_km2": 0.00364348777551618,
     "polygon_vertices": [
       [
         13.0692591,
@@ -3658,7 +3658,7 @@
     },
     "violation_count": 6,
     "density_score": 60000.0,
-    "cluster_size_km2": 6.59235629488069e-05,
+    "cluster_size_km2": 6.592356294880689e-05,
     "polygon_vertices": [
       [
         12.8427925,
@@ -3716,8 +3716,8 @@
       "longitude": 77.63683252222222
     },
     "violation_count": 18,
-    "density_score": 1735.386728356183,
-    "cluster_size_km2": 0.010372327796381276,
+    "density_score": 1735.3867283561829,
+    "cluster_size_km2": 0.010372327796381278,
     "polygon_vertices": [
       [
         13.0311316,
@@ -3772,7 +3772,7 @@
     },
     "violation_count": 14,
     "density_score": 4186.18074355007,
-    "cluster_size_km2": 0.003344337203206226,
+    "cluster_size_km2": 0.0033443372032062263,
     "polygon_vertices": [
       [
         13.0522152,
@@ -4011,8 +4011,8 @@
       "longitude": 77.53809463571429
     },
     "violation_count": 14,
-    "density_score": 2683.337560890772,
-    "cluster_size_km2": 0.005217383084427329,
+    "density_score": 2683.33756089077,
+    "cluster_size_km2": 0.005217383084427332,
     "polygon_vertices": [
       [
         13.013985,
@@ -4074,8 +4074,8 @@
       "longitude": 77.6794210633468
     },
     "violation_count": 5801,
-    "density_score": 4068.814766892446,
-    "cluster_size_km2": 1.4257223128470182,
+    "density_score": 4068.814766892531,
+    "cluster_size_km2": 1.4257223128469885,
     "polygon_vertices": [
       [
         12.9954152,
@@ -4157,8 +4157,8 @@
       "longitude": 77.71746151593634
     },
     "violation_count": 398,
-    "density_score": 50439.44927851395,
-    "cluster_size_km2": 0.007890649198058134,
+    "density_score": 50439.44927851385,
+    "cluster_size_km2": 0.00789064919805815,
     "polygon_vertices": [
       [
         12.9497367,
@@ -4393,8 +4393,8 @@
       "longitude": 77.61448312000002
     },
     "violation_count": 5,
-    "density_score": 2746.878325699403,
-    "cluster_size_km2": 0.001820248080601427,
+    "density_score": 2746.8783256994034,
+    "cluster_size_km2": 0.0018202480806014268,
     "polygon_vertices": [
       [
         12.9401336,
@@ -4440,8 +4440,8 @@
       "longitude": 77.64143162
     },
     "violation_count": 5,
-    "density_score": 1851.9959037359633,
-    "cluster_size_km2": 0.002699789988689329,
+    "density_score": 1851.995903735963,
+    "cluster_size_km2": 0.0026997899886893294,
     "polygon_vertices": [
       [
         13.0074191,
@@ -4538,8 +4538,8 @@
       "longitude": 77.58490947914005
     },
     "violation_count": 1094,
-    "density_score": 10134.17713170238,
-    "cluster_size_km2": 0.10795153723706677,
+    "density_score": 10134.177131701856,
+    "cluster_size_km2": 0.10795153723707236,
     "polygon_vertices": [
       [
         12.9465292,
@@ -4617,8 +4617,8 @@
       "longitude": 77.53521201722991
     },
     "violation_count": 2888,
-    "density_score": 9900.115683834254,
-    "cluster_size_km2": 0.29171376297307017,
+    "density_score": 9900.115683830209,
+    "cluster_size_km2": 0.29171376297318935,
     "polygon_vertices": [
       [
         12.9519065,
@@ -4696,8 +4696,8 @@
       "longitude": 77.6367731960784
     },
     "violation_count": 102,
-    "density_score": 1177.437317389875,
-    "cluster_size_km2": 0.08662881538875634,
+    "density_score": 1177.437317389876,
+    "cluster_size_km2": 0.08662881538875628,
     "polygon_vertices": [
       [
         13.0841578,
@@ -4755,8 +4755,8 @@
       "longitude": 77.51964780365725
     },
     "violation_count": 734,
-    "density_score": 5871.617044522763,
-    "cluster_size_km2": 0.12500815268337354,
+    "density_score": 5871.617044522937,
+    "cluster_size_km2": 0.12500815268336982,
     "polygon_vertices": [
       [
         12.9598976,
@@ -4822,8 +4822,8 @@
       "longitude": 77.60274100833334
     },
     "violation_count": 36,
-    "density_score": 3316.528440459983,
-    "cluster_size_km2": 0.010854723740890644,
+    "density_score": 3316.5284404599834,
+    "cluster_size_km2": 0.010854723740890642,
     "polygon_vertices": [
       [
         12.9440991,
@@ -4936,8 +4936,8 @@
       "longitude": 77.59568470354189
     },
     "violation_count": 480,
-    "density_score": 34391.48804170996,
-    "cluster_size_km2": 0.013956941886837129,
+    "density_score": 34391.48804170939,
+    "cluster_size_km2": 0.013956941886837361,
     "polygon_vertices": [
       [
         12.872512673369334,
@@ -4999,8 +4999,8 @@
       "longitude": 77.63906397153067
     },
     "violation_count": 296,
-    "density_score": 2158.1657241595603,
-    "cluster_size_km2": 0.1371535080399209,
+    "density_score": 2158.1657241595626,
+    "cluster_size_km2": 0.13715350803992077,
     "polygon_vertices": [
       [
         13.0210522,
@@ -5070,8 +5070,8 @@
       "longitude": 77.69870208965519
     },
     "violation_count": 29,
-    "density_score": 18710.366056250507,
-    "cluster_size_km2": 0.0015499429520948402,
+    "density_score": 18710.3660562505,
+    "cluster_size_km2": 0.0015499429520948406,
     "polygon_vertices": [
       [
         12.9149463,
@@ -5216,8 +5216,8 @@
       "longitude": 77.70394104671384
     },
     "violation_count": 162,
-    "density_score": 15035.83297222551,
-    "cluster_size_km2": 0.010774261745208904,
+    "density_score": 15035.83297222552,
+    "cluster_size_km2": 0.010774261745208897,
     "polygon_vertices": [
       [
         12.9030749,
@@ -5418,7 +5418,7 @@
     },
     "violation_count": 19,
     "density_score": 190000.0,
-    "cluster_size_km2": 8.854645180826379e-06,
+    "cluster_size_km2": 8.85464518082638e-06,
     "polygon_vertices": [
       [
         13.085195,
@@ -5598,8 +5598,8 @@
       "longitude": 77.66400555714286
     },
     "violation_count": 21,
-    "density_score": 85207.51559854115,
-    "cluster_size_km2": 0.00024645713294754886,
+    "density_score": 85207.51559854098,
+    "cluster_size_km2": 0.00024645713294754935,
     "polygon_vertices": [
       [
         13.0282479,
@@ -5779,8 +5779,8 @@
       "longitude": 77.69656939689824
     },
     "violation_count": 221,
-    "density_score": 86766.52460752586,
-    "cluster_size_km2": 0.00254706525356014,
+    "density_score": 86766.52460752487,
+    "cluster_size_km2": 0.0025470652535601692,
     "polygon_vertices": [
       [
         12.9054633,
@@ -5850,8 +5850,8 @@
       "longitude": 77.55362468947368
     },
     "violation_count": 19,
-    "density_score": 14961.647576525345,
-    "cluster_size_km2": 0.0012699136176560384,
+    "density_score": 14961.647576525324,
+    "cluster_size_km2": 0.0012699136176560401,
     "polygon_vertices": [
       [
         13.0440913,
@@ -5956,8 +5956,8 @@
       "longitude": 77.50391241666667
     },
     "violation_count": 6,
-    "density_score": 5443.495153860229,
-    "cluster_size_km2": 0.0011022330011160437,
+    "density_score": 5443.49515386023,
+    "cluster_size_km2": 0.0011022330011160434,
     "polygon_vertices": [
       [
         13.0692983,
@@ -6007,8 +6007,8 @@
       "longitude": 77.61658741929827
     },
     "violation_count": 57,
-    "density_score": 48957.51659103611,
-    "cluster_size_km2": 0.0011642747420410706,
+    "density_score": 48957.516591036074,
+    "cluster_size_km2": 0.0011642747420410715,
     "polygon_vertices": [
       [
         12.8757014,
@@ -6066,8 +6066,8 @@
       "longitude": 77.68761646591899
     },
     "violation_count": 30,
-    "density_score": 173649.1415665204,
-    "cluster_size_km2": 0.0001727621555129185,
+    "density_score": 173649.1415665205,
+    "cluster_size_km2": 0.0001727621555129184,
     "polygon_vertices": [
       [
         12.99105195894514,
@@ -6117,8 +6117,8 @@
       "longitude": 77.72919524583334
     },
     "violation_count": 24,
-    "density_score": 3215.3660432876745,
-    "cluster_size_km2": 0.007464157945594361,
+    "density_score": 3215.366043287678,
+    "cluster_size_km2": 0.007464157945594354,
     "polygon_vertices": [
       [
         12.9890584,
@@ -6239,8 +6239,8 @@
       "longitude": 77.72043943
     },
     "violation_count": 20,
-    "density_score": 17913.91282631739,
-    "cluster_size_km2": 0.001116450671269201,
+    "density_score": 17913.912826317377,
+    "cluster_size_km2": 0.0011164506712692019,
     "polygon_vertices": [
       [
         12.990965,
@@ -6306,8 +6306,8 @@
       "longitude": 77.64355061284496
     },
     "violation_count": 2558,
-    "density_score": 5524.8897917537615,
-    "cluster_size_km2": 0.4629956608035825,
+    "density_score": 5524.889791753672,
+    "cluster_size_km2": 0.46299566080358995,
     "polygon_vertices": [
       [
         12.9676718,
@@ -6487,8 +6487,8 @@
       "longitude": 77.70461603809524
     },
     "violation_count": 21,
-    "density_score": 68446.1429452272,
-    "cluster_size_km2": 0.0003068105680813143,
+    "density_score": 68446.1429452273,
+    "cluster_size_km2": 0.00030681056808131384,
     "polygon_vertices": [
       [
         13.0176581,
@@ -6609,8 +6609,8 @@
       "longitude": 77.60048207599999
     },
     "violation_count": 50,
-    "density_score": 99317.85292835663,
-    "cluster_size_km2": 0.0005034341613895713,
+    "density_score": 99317.8529283568,
+    "cluster_size_km2": 0.0005034341613895704,
     "polygon_vertices": [
       [
         12.922527,
@@ -6681,7 +6681,7 @@
     },
     "violation_count": 16,
     "density_score": 160000.0,
-    "cluster_size_km2": 4.5838259740354215e-05,
+    "cluster_size_km2": 4.58382597403542e-05,
     "polygon_vertices": [
       [
         12.9869504,
@@ -6731,8 +6731,8 @@
       "longitude": 77.7234973390411
     },
     "violation_count": 146,
-    "density_score": 157515.90026599995,
-    "cluster_size_km2": 0.0009268905536104428,
+    "density_score": 157515.90026599992,
+    "cluster_size_km2": 0.000926890553610443,
     "polygon_vertices": [
       [
         13.0035297,
@@ -6790,8 +6790,8 @@
       "longitude": 77.62609602698413
     },
     "violation_count": 63,
-    "density_score": 122319.25581287067,
-    "cluster_size_km2": 0.0005150456449504577,
+    "density_score": 122319.25581287047,
+    "cluster_size_km2": 0.0005150456449504586,
     "polygon_vertices": [
       [
         12.9038208,
@@ -7058,8 +7058,8 @@
       "longitude": 77.55920588000001
     },
     "violation_count": 15,
-    "density_score": 148757.462792963,
-    "cluster_size_km2": 0.00010083527722489214,
+    "density_score": 148757.46279296314,
+    "cluster_size_km2": 0.00010083527722489203,
     "polygon_vertices": [
       [
         12.9480101,
@@ -7125,8 +7125,8 @@
       "longitude": 77.62135861052631
     },
     "violation_count": 19,
-    "density_score": 147815.34884212393,
-    "cluster_size_km2": 0.0001285387488432828,
+    "density_score": 147815.34884212367,
+    "cluster_size_km2": 0.00012853874884328302,
     "polygon_vertices": [
       [
         12.9378446,
@@ -7176,8 +7176,8 @@
       "longitude": 77.7090077722222
     },
     "violation_count": 36,
-    "density_score": 3849.549223640272,
-    "cluster_size_km2": 0.009351744297467927,
+    "density_score": 3849.549223640271,
+    "cluster_size_km2": 0.00935174429746793,
     "polygon_vertices": [
       [
         12.9021005,
@@ -7290,8 +7290,8 @@
       "longitude": 77.50669386994943
     },
     "violation_count": 22,
-    "density_score": 3172.1925751116864,
-    "cluster_size_km2": 0.006935266217003053,
+    "density_score": 3172.192575111686,
+    "cluster_size_km2": 0.006935266217003054,
     "polygon_vertices": [
       [
         13.0594023,
@@ -7345,8 +7345,8 @@
       "longitude": 77.6604547515625
     },
     "violation_count": 64,
-    "density_score": 29049.179331278454,
-    "cluster_size_km2": 0.002203160346464196,
+    "density_score": 29049.17933127884,
+    "cluster_size_km2": 0.002203160346464167,
     "polygon_vertices": [
       [
         12.900317,
@@ -7550,8 +7550,8 @@
       "longitude": 77.59494253974688
     },
     "violation_count": 395,
-    "density_score": 4560.762651443983,
-    "cluster_size_km2": 0.08660832193820459,
+    "density_score": 4560.7626514439335,
+    "cluster_size_km2": 0.08660832193820552,
     "polygon_vertices": [
       [
         12.9988034,
@@ -7629,8 +7629,8 @@
       "longitude": 77.62878228621095
     },
     "violation_count": 10,
-    "density_score": 35894.90564349263,
-    "cluster_size_km2": 0.0002785910652425101,
+    "density_score": 35894.905643492646,
+    "cluster_size_km2": 0.00027859106524251,
     "polygon_vertices": [
       [
         12.9243145,
@@ -7680,8 +7680,8 @@
       "longitude": 77.67780255809576
     },
     "violation_count": 1138,
-    "density_score": 993.8556908511285,
-    "cluster_size_km2": 1.145035451802291,
+    "density_score": 993.8556908511415,
+    "cluster_size_km2": 1.145035451802276,
     "polygon_vertices": [
       [
         12.9088119,
@@ -7747,8 +7747,8 @@
       "longitude": 77.55620864876025
     },
     "violation_count": 56,
-    "density_score": 118049.2235171243,
-    "cluster_size_km2": 0.0004743783849783358,
+    "density_score": 118049.22351712067,
+    "cluster_size_km2": 0.0004743783849783504,
     "polygon_vertices": [
       [
         12.9386087,
@@ -7806,8 +7806,8 @@
       "longitude": 77.48873818333334
     },
     "violation_count": 54,
-    "density_score": 135237.57197515716,
-    "cluster_size_km2": 0.0003992973196081905,
+    "density_score": 135237.57197515742,
+    "cluster_size_km2": 0.0003992973196081898,
     "polygon_vertices": [
       [
         12.9995767,
@@ -7865,8 +7865,8 @@
       "longitude": 77.55929863684209
     },
     "violation_count": 19,
-    "density_score": 26411.84507742612,
-    "cluster_size_km2": 0.0007193742029116727,
+    "density_score": 26411.84507742611,
+    "cluster_size_km2": 0.0007193742029116729,
     "polygon_vertices": [
       [
         12.9685093,
@@ -7928,8 +7928,8 @@
       "longitude": 77.59422738304231
     },
     "violation_count": 401,
-    "density_score": 45780.38156858014,
-    "cluster_size_km2": 0.008759210523383082,
+    "density_score": 45780.38156858029,
+    "cluster_size_km2": 0.008759210523383052,
     "polygon_vertices": [
       [
         13.0953398,
@@ -8125,8 +8125,8 @@
       "longitude": 77.63938613333333
     },
     "violation_count": 9,
-    "density_score": 16716.409546119266,
-    "cluster_size_km2": 0.0005383931265365152,
+    "density_score": 16716.409546119274,
+    "cluster_size_km2": 0.000538393126536515,
     "polygon_vertices": [
       [
         12.924519,
@@ -8180,8 +8180,8 @@
       "longitude": 77.7205875596154
     },
     "violation_count": 52,
-    "density_score": 49639.48780215802,
-    "cluster_size_km2": 0.001047553113506126,
+    "density_score": 49639.48780215803,
+    "cluster_size_km2": 0.0010475531135061258,
     "polygon_vertices": [
       [
         13.0256155,
@@ -8251,8 +8251,8 @@
       "longitude": 77.5884454871871
     },
     "violation_count": 5951,
-    "density_score": 14709.592590926362,
-    "cluster_size_km2": 0.4045659295602031,
+    "density_score": 14709.592590926497,
+    "cluster_size_km2": 0.4045659295601994,
     "polygon_vertices": [
       [
         13.0656762,
@@ -8373,8 +8373,8 @@
       "longitude": 77.64020445555553
     },
     "violation_count": 18,
-    "density_score": 8398.594847966953,
-    "cluster_size_km2": 0.002143215659981176,
+    "density_score": 8398.59484796694,
+    "cluster_size_km2": 0.0021432156599811795,
     "polygon_vertices": [
       [
         12.874175,
@@ -8492,7 +8492,7 @@
     },
     "violation_count": 12,
     "density_score": 120000.0,
-    "cluster_size_km2": 3.761495521518549e-05,
+    "cluster_size_km2": 3.7614955215185436e-05,
     "polygon_vertices": [
       [
         13.043603,
@@ -8610,7 +8610,7 @@
     },
     "violation_count": 12,
     "density_score": 120000.0,
-    "cluster_size_km2": 6.466521745370898e-05,
+    "cluster_size_km2": 6.466521745370892e-05,
     "polygon_vertices": [
       [
         13.0727167,
@@ -8884,8 +8884,8 @@
       "longitude": 77.5472832902818
     },
     "violation_count": 358,
-    "density_score": 1734.3276256309186,
-    "cluster_size_km2": 0.20642005276815314,
+    "density_score": 1734.3276256309423,
+    "cluster_size_km2": 0.20642005276815034,
     "polygon_vertices": [
       [
         12.9077195,
@@ -8959,8 +8959,8 @@
       "longitude": 77.59854475
     },
     "violation_count": 28,
-    "density_score": 2619.3941435959923,
-    "cluster_size_km2": 0.01068949477055815,
+    "density_score": 2619.3941435959937,
+    "cluster_size_km2": 0.010689494770558142,
     "polygon_vertices": [
       [
         12.937452,
@@ -9097,8 +9097,8 @@
       "longitude": 77.47750182655913
     },
     "violation_count": 93,
-    "density_score": 52489.16275313576,
-    "cluster_size_km2": 0.00177179431185429,
+    "density_score": 52489.16275314266,
+    "cluster_size_km2": 0.001771794311854057,
     "polygon_vertices": [
       [
         12.9851836,
@@ -9156,8 +9156,8 @@
       "longitude": 77.58109741319775
     },
     "violation_count": 4323,
-    "density_score": 586.7359122301328,
-    "cluster_size_km2": 7.367880352795601,
+    "density_score": 586.7359122301258,
+    "cluster_size_km2": 7.36788035279569,
     "polygon_vertices": [
       [
         12.9061734,
@@ -9286,8 +9286,8 @@
       "longitude": 77.7363847076923
     },
     "violation_count": 13,
-    "density_score": 28081.181183770113,
-    "cluster_size_km2": 0.00046294348926866085,
+    "density_score": 28081.18118377011,
+    "cluster_size_km2": 0.0004629434892686609,
     "polygon_vertices": [
       [
         12.9209006,
@@ -9404,8 +9404,8 @@
       "longitude": 77.65158540454547
     },
     "violation_count": 22,
-    "density_score": 12855.406114482163,
-    "cluster_size_km2": 0.0017113422792000372,
+    "density_score": 12855.406114482157,
+    "cluster_size_km2": 0.0017113422792000381,
     "polygon_vertices": [
       [
         13.0559111,
@@ -9455,8 +9455,8 @@
       "longitude": 77.60703419756098
     },
     "violation_count": 164,
-    "density_score": 15470.067989484334,
-    "cluster_size_km2": 0.010601116951229807,
+    "density_score": 15470.06798948446,
+    "cluster_size_km2": 0.01060111695122972,
     "polygon_vertices": [
       [
         12.9526822,
@@ -9645,7 +9645,7 @@
     },
     "violation_count": 31,
     "density_score": 4534.663234681409,
-    "cluster_size_km2": 0.006836229813695957,
+    "cluster_size_km2": 0.006836229813695958,
     "polygon_vertices": [
       [
         12.9495975,
@@ -10006,8 +10006,8 @@
       "longitude": 77.51133746484375
     },
     "violation_count": 512,
-    "density_score": 8131.273226287658,
-    "cluster_size_km2": 0.06296676864144118,
+    "density_score": 8131.273226287656,
+    "cluster_size_km2": 0.0629667686414412,
     "polygon_vertices": [
       [
         12.9603542,
@@ -10120,8 +10120,8 @@
       "longitude": 77.54826110635491
     },
     "violation_count": 53,
-    "density_score": 21045.99737553048,
-    "cluster_size_km2": 0.0025182935764128445,
+    "density_score": 21045.99737553049,
+    "cluster_size_km2": 0.0025182935764128437,
     "polygon_vertices": [
       [
         13.0820885,
@@ -10171,8 +10171,8 @@
       "longitude": 77.57078739999999
     },
     "violation_count": 13,
-    "density_score": 19756.91931756254,
-    "cluster_size_km2": 0.0006579973219025041,
+    "density_score": 19756.919317562544,
+    "cluster_size_km2": 0.0006579973219025039,
     "polygon_vertices": [
       [
         12.8860909,
@@ -10364,8 +10364,8 @@
       "longitude": 77.51773159743031
     },
     "violation_count": 467,
-    "density_score": 22860.441873425407,
-    "cluster_size_km2": 0.020428301543150562,
+    "density_score": 22860.441873425927,
+    "cluster_size_km2": 0.020428301543150097,
     "polygon_vertices": [
       [
         13.0376011,
@@ -10604,8 +10604,8 @@
       "longitude": 77.57129817600001
     },
     "violation_count": 25,
-    "density_score": 10972.440508182102,
-    "cluster_size_km2": 0.0022784356845095316,
+    "density_score": 10972.440508182031,
+    "cluster_size_km2": 0.0022784356845095464,
     "polygon_vertices": [
       [
         13.0633983,
@@ -10667,8 +10667,8 @@
       "longitude": 77.64513013391858
     },
     "violation_count": 23,
-    "density_score": 3155.737422914836,
-    "cluster_size_km2": 0.007288312339610235,
+    "density_score": 3155.7374229148336,
+    "cluster_size_km2": 0.00728831233961024,
     "polygon_vertices": [
       [
         12.9863914,
@@ -10786,7 +10786,7 @@
     },
     "violation_count": 9,
     "density_score": 90000.0,
-    "cluster_size_km2": 4.937431065758426e-05,
+    "cluster_size_km2": 4.937431065758415e-05,
     "polygon_vertices": [
       [
         12.8960412,
@@ -10841,7 +10841,7 @@
     },
     "violation_count": 9,
     "density_score": 90000.0,
-    "cluster_size_km2": 8.173632559997491e-05,
+    "cluster_size_km2": 8.173632559997495e-05,
     "polygon_vertices": [
       [
         12.9468682,
@@ -10895,8 +10895,8 @@
       "longitude": 77.50633090972225
     },
     "violation_count": 72,
-    "density_score": 2822.0431389421383,
-    "cluster_size_km2": 0.025513429970808202,
+    "density_score": 2822.043138942136,
+    "cluster_size_km2": 0.02551342997080822,
     "polygon_vertices": [
       [
         13.012399,
@@ -11025,8 +11025,8 @@
       "longitude": 77.50763074388887
     },
     "violation_count": 180,
-    "density_score": 5013.369983769178,
-    "cluster_size_km2": 0.03590399283969691,
+    "density_score": 5013.369983769177,
+    "cluster_size_km2": 0.03590399283969692,
     "polygon_vertices": [
       [
         13.0579488,
@@ -11163,8 +11163,8 @@
       "longitude": 77.57979716230776
     },
     "violation_count": 260,
-    "density_score": 31358.526104683297,
-    "cluster_size_km2": 0.00829120600668696,
+    "density_score": 31358.526104683242,
+    "cluster_size_km2": 0.008291206006686975,
     "polygon_vertices": [
       [
         13.0078898,
@@ -11226,8 +11226,8 @@
       "longitude": 77.71542155459564
     },
     "violation_count": 4261,
-    "density_score": 1172.628959390499,
-    "cluster_size_km2": 3.633715478265822,
+    "density_score": 1172.6289593904796,
+    "cluster_size_km2": 3.6337154782658816,
     "polygon_vertices": [
       [
         12.9875857,
@@ -11399,8 +11399,8 @@
       "longitude": 77.58880789682843
     },
     "violation_count": 93,
-    "density_score": 3982.951610386053,
-    "cluster_size_km2": 0.023349517919698214,
+    "density_score": 3982.9516103860506,
+    "cluster_size_km2": 0.023349517919698227,
     "polygon_vertices": [
       [
         12.8573862,
@@ -11470,8 +11470,8 @@
       "longitude": 77.74736585737709
     },
     "violation_count": 183,
-    "density_score": 2046.7098158959361,
-    "cluster_size_km2": 0.08941179574100627,
+    "density_score": 2046.7098158959336,
+    "cluster_size_km2": 0.08941179574100638,
     "polygon_vertices": [
       [
         12.9443237,
@@ -11529,8 +11529,8 @@
       "longitude": 77.51259390434782
     },
     "violation_count": 46,
-    "density_score": 35829.91794704317,
-    "cluster_size_km2": 0.0012838432973245508,
+    "density_score": 35829.91794704357,
+    "cluster_size_km2": 0.0012838432973245363,
     "polygon_vertices": [
       [
         12.9713717,
@@ -11597,7 +11597,7 @@
     },
     "violation_count": 8,
     "density_score": 80000.0,
-    "cluster_size_km2": 1.2475704750362531e-05,
+    "cluster_size_km2": 1.2475704750362528e-05,
     "polygon_vertices": [
       [
         13.0061083,
@@ -11648,7 +11648,7 @@
     },
     "violation_count": 8,
     "density_score": 80000.0,
-    "cluster_size_km2": 2.0052044421168262e-05,
+    "cluster_size_km2": 2.0052044421168374e-05,
     "polygon_vertices": [
       [
         13.0422678,
@@ -11821,7 +11821,7 @@
     },
     "violation_count": 8,
     "density_score": 80000.0,
-    "cluster_size_km2": 8.498771431807404e-05,
+    "cluster_size_km2": 8.49877143180741e-05,
     "polygon_vertices": [
       [
         12.9560744,
@@ -11872,7 +11872,7 @@
     },
     "violation_count": 8,
     "density_score": 80000.0,
-    "cluster_size_km2": 1.3891408033469027e-05,
+    "cluster_size_km2": 1.3891408033469032e-05,
     "polygon_vertices": [
       [
         12.956439,
@@ -11993,8 +11993,8 @@
       "longitude": 77.73454160716454
     },
     "violation_count": 656,
-    "density_score": 9591.58551938923,
-    "cluster_size_km2": 0.06839328061809041,
+    "density_score": 9591.585519389233,
+    "cluster_size_km2": 0.06839328061809039,
     "polygon_vertices": [
       [
         12.988811,
@@ -12064,8 +12064,8 @@
       "longitude": 77.6953217669132
     },
     "violation_count": 530,
-    "density_score": 70808.87684138515,
-    "cluster_size_km2": 0.007484937251401716,
+    "density_score": 70808.87684138406,
+    "cluster_size_km2": 0.007484937251401832,
     "polygon_vertices": [
       [
         12.9782667,
@@ -12202,8 +12202,8 @@
       "longitude": 77.53320153939396
     },
     "violation_count": 66,
-    "density_score": 15400.76067196131,
-    "cluster_size_km2": 0.004285502606384883,
+    "density_score": 15400.760671961303,
+    "cluster_size_km2": 0.004285502606384885,
     "polygon_vertices": [
       [
         12.9365503,
@@ -12261,8 +12261,8 @@
       "longitude": 77.5781159755102
     },
     "violation_count": 49,
-    "density_score": 14219.04843628187,
-    "cluster_size_km2": 0.003446081516606253,
+    "density_score": 14219.048436281842,
+    "cluster_size_km2": 0.00344608151660626,
     "polygon_vertices": [
       [
         13.1175033,
@@ -12336,8 +12336,8 @@
       "longitude": 77.5971090586207
     },
     "violation_count": 58,
-    "density_score": 5783.24972702471,
-    "cluster_size_km2": 0.010028963426733964,
+    "density_score": 5783.249727024711,
+    "cluster_size_km2": 0.010028963426733963,
     "polygon_vertices": [
       [
         12.9284852,
@@ -12395,8 +12395,8 @@
       "longitude": 77.60237183913044
     },
     "violation_count": 23,
-    "density_score": 28439.906969339583,
-    "cluster_size_km2": 0.0008087227579469854,
+    "density_score": 28439.906969339547,
+    "cluster_size_km2": 0.0008087227579469864,
     "polygon_vertices": [
       [
         12.9969226,
@@ -12462,8 +12462,8 @@
       "longitude": 77.59388411833336
     },
     "violation_count": 60,
-    "density_score": 71322.24502571828,
-    "cluster_size_km2": 0.0008412522625776074,
+    "density_score": 71322.24502571858,
+    "cluster_size_km2": 0.0008412522625776037,
     "polygon_vertices": [
       [
         12.9036123,
@@ -12545,8 +12545,8 @@
       "longitude": 77.71197088750002
     },
     "violation_count": 64,
-    "density_score": 7122.967196170859,
-    "cluster_size_km2": 0.00898501961856639,
+    "density_score": 7122.967196170854,
+    "cluster_size_km2": 0.008985019618566396,
     "polygon_vertices": [
       [
         13.0042686,
@@ -12620,8 +12620,8 @@
       "longitude": 77.51086141935487
     },
     "violation_count": 31,
-    "density_score": 5132.883899066043,
-    "cluster_size_km2": 0.006039489809157893,
+    "density_score": 5132.883899066044,
+    "cluster_size_km2": 0.006039489809157892,
     "polygon_vertices": [
       [
         12.9797798,
@@ -12861,7 +12861,7 @@
     },
     "violation_count": 7,
     "density_score": 70000.0,
-    "cluster_size_km2": 5.9733261720431526e-05,
+    "cluster_size_km2": 5.973326172043151e-05,
     "polygon_vertices": [
       [
         12.998132,
@@ -12908,7 +12908,7 @@
     },
     "violation_count": 7,
     "density_score": 70000.0,
-    "cluster_size_km2": 5.144134443289124e-05,
+    "cluster_size_km2": 5.1441344432891216e-05,
     "polygon_vertices": [
       [
         13.0316309,
@@ -12963,7 +12963,7 @@
     },
     "violation_count": 7,
     "density_score": 70000.0,
-    "cluster_size_km2": 7.382909519433443e-07,
+    "cluster_size_km2": 7.382909519433447e-07,
     "polygon_vertices": [
       [
         12.8592971,
@@ -13057,7 +13057,7 @@
     },
     "violation_count": 7,
     "density_score": 70000.0,
-    "cluster_size_km2": 0.0,
+    "cluster_size_km2": 6.462348535570528e-33,
     "polygon_vertices": [
       [
         12.9894244,
@@ -13116,7 +13116,7 @@
     },
     "violation_count": 7,
     "density_score": 70000.0,
-    "cluster_size_km2": 6.775822142826549e-05,
+    "cluster_size_km2": 6.77582214282655e-05,
     "polygon_vertices": [
       [
         12.9058611,
@@ -13167,7 +13167,7 @@
     },
     "violation_count": 7,
     "density_score": 70000.0,
-    "cluster_size_km2": 9.006937524059635e-05,
+    "cluster_size_km2": 9.006937524059632e-05,
     "polygon_vertices": [
       [
         12.9145983,
@@ -13340,7 +13340,7 @@
     },
     "violation_count": 7,
     "density_score": 70000.0,
-    "cluster_size_km2": 1.658776092794784e-05,
+    "cluster_size_km2": 1.6587760927947844e-05,
     "polygon_vertices": [
       [
         12.995082442660811,
@@ -13665,8 +13665,8 @@
       "longitude": 77.5756489231971
     },
     "violation_count": 1151,
-    "density_score": 13775.637666374814,
-    "cluster_size_km2": 0.08355330097056017,
+    "density_score": 13775.637666374794,
+    "cluster_size_km2": 0.0835533009705603,
     "polygon_vertices": [
       [
         13.046782,
@@ -13732,8 +13732,8 @@
       "longitude": 77.56073672391358
     },
     "violation_count": 17,
-    "density_score": 3812.6567988525135,
-    "cluster_size_km2": 0.00445883301248527,
+    "density_score": 3812.656798852512,
+    "cluster_size_km2": 0.004458833012485272,
     "polygon_vertices": [
       [
         12.9242033,
@@ -13850,8 +13850,8 @@
       "longitude": 77.59494959285713
     },
     "violation_count": 28,
-    "density_score": 62284.71726736078,
-    "cluster_size_km2": 0.00044954848040504655,
+    "density_score": 62284.71726736128,
+    "cluster_size_km2": 0.0004495484804050429,
     "polygon_vertices": [
       [
         13.0118633,
@@ -13993,7 +13993,7 @@
     },
     "violation_count": 6,
     "density_score": 60000.0,
-    "cluster_size_km2": 6.059560769466049e-05,
+    "cluster_size_km2": 6.059560769466043e-05,
     "polygon_vertices": [
       [
         13.100787,
@@ -14264,7 +14264,7 @@
     },
     "violation_count": 6,
     "density_score": 60000.0,
-    "cluster_size_km2": 1.851601892744746e-05,
+    "cluster_size_km2": 1.8516018927447463e-05,
     "polygon_vertices": [
       [
         12.9184007,
@@ -14327,7 +14327,7 @@
     },
     "violation_count": 6,
     "density_score": 60000.0,
-    "cluster_size_km2": 4.4574763047497755e-06,
+    "cluster_size_km2": 4.457476304749719e-06,
     "polygon_vertices": [
       [
         12.9170433,
@@ -14542,8 +14542,8 @@
       "longitude": 77.57710155714285
     },
     "violation_count": 14,
-    "density_score": 59283.08781161543,
-    "cluster_size_km2": 0.00023615504044742012,
+    "density_score": 59283.08781161554,
+    "cluster_size_km2": 0.00023615504044741966,
     "polygon_vertices": [
       [
         13.031991,
@@ -14597,8 +14597,8 @@
       "longitude": 77.53604656818182
     },
     "violation_count": 22,
-    "density_score": 11989.309853974317,
-    "cluster_size_km2": 0.0018349680063283423,
+    "density_score": 11989.309853974315,
+    "cluster_size_km2": 0.0018349680063283426,
     "polygon_vertices": [
       [
         13.01021,
@@ -14660,8 +14660,8 @@
       "longitude": 77.64798744737604
     },
     "violation_count": 8,
-    "density_score": 58736.64088665114,
-    "cluster_size_km2": 0.00013620118343911168,
+    "density_score": 58736.640886651345,
+    "cluster_size_km2": 0.00013620118343911122,
     "polygon_vertices": [
       [
         13.0227243,
@@ -14719,8 +14719,8 @@
       "longitude": 77.53651808683128
     },
     "violation_count": 243,
-    "density_score": 54464.76023600609,
-    "cluster_size_km2": 0.004461600472434563,
+    "density_score": 54464.760236006085,
+    "cluster_size_km2": 0.004461600472434564,
     "polygon_vertices": [
       [
         12.9350695,
@@ -14786,8 +14786,8 @@
       "longitude": 77.5031673913537
     },
     "violation_count": 480,
-    "density_score": 2721.914935063021,
-    "cluster_size_km2": 0.17634643677389075,
+    "density_score": 2721.9149350630228,
+    "cluster_size_km2": 0.17634643677389064,
     "polygon_vertices": [
       [
         12.9883567,
@@ -14952,8 +14952,8 @@
       "longitude": 77.57513848639132
     },
     "violation_count": 61,
-    "density_score": 6213.558516656647,
-    "cluster_size_km2": 0.009817240770562905,
+    "density_score": 6213.558516656643,
+    "cluster_size_km2": 0.00981724077056291,
     "polygon_vertices": [
       [
         12.9234076,
@@ -15023,8 +15023,8 @@
       "longitude": 77.50365327142856
     },
     "violation_count": 14,
-    "density_score": 55511.882992962135,
-    "cluster_size_km2": 0.000252198254593074,
+    "density_score": 55511.88299296212,
+    "cluster_size_km2": 0.0002521982545930741,
     "polygon_vertices": [
       [
         13.031387,
@@ -15497,7 +15497,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 7.105427357601002e-21,
+    "cluster_size_km2": 0.0,
     "polygon_vertices": [
       [
         12.9858468,
@@ -15556,7 +15556,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 1.7879410138075984e-05,
+    "cluster_size_km2": 1.7879410138075997e-05,
     "polygon_vertices": [
       [
         12.93363,
@@ -15607,7 +15607,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 2.962352782762072e-05,
+    "cluster_size_km2": 2.9623527827620764e-05,
     "polygon_vertices": [
       [
         12.8453744,
@@ -15709,7 +15709,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 1.9948097753148887e-05,
+    "cluster_size_km2": 1.994809775314843e-05,
     "polygon_vertices": [
       [
         13.022386,
@@ -15764,7 +15764,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 3.612108049727156e-05,
+    "cluster_size_km2": 3.6121080497271536e-05,
     "polygon_vertices": [
       [
         13.0721041,
@@ -15870,7 +15870,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 8.881784197001252e-22,
+    "cluster_size_km2": 0.0,
     "polygon_vertices": [
       [
         12.847896,
@@ -15921,7 +15921,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 7.952389313023667e-06,
+    "cluster_size_km2": 7.952389313023665e-06,
     "polygon_vertices": [
       [
         12.9515125,
@@ -15976,7 +15976,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 3.597611513033424e-05,
+    "cluster_size_km2": 3.597611513033423e-05,
     "polygon_vertices": [
       [
         12.9312281,
@@ -16298,7 +16298,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 3.248686569972038e-05,
+    "cluster_size_km2": 3.248686569972039e-05,
     "polygon_vertices": [
       [
         12.8898713,
@@ -16349,7 +16349,7 @@
     },
     "violation_count": 5,
     "density_score": 50000.0,
-    "cluster_size_km2": 0.0,
+    "cluster_size_km2": 8.881784197001252e-22,
     "polygon_vertices": [
       [
         12.9679925,
@@ -16399,8 +16399,8 @@
       "longitude": 77.56272187639577
     },
     "violation_count": 380,
-    "density_score": 3591.261097473567,
-    "cluster_size_km2": 0.10581241232149007,
+    "density_score": 3591.2610974735653,
+    "cluster_size_km2": 0.10581241232149012,
     "polygon_vertices": [
       [
         12.8911968,
@@ -16454,8 +16454,8 @@
       "longitude": 77.60511193750001
     },
     "violation_count": 8,
-    "density_score": 48014.473488581774,
-    "cluster_size_km2": 0.00016661642664690397,
+    "density_score": 48014.47348858178,
+    "cluster_size_km2": 0.00016661642664690394,
     "polygon_vertices": [
       [
         12.9164411,
@@ -16517,8 +16517,8 @@
       "longitude": 77.54715331666667
     },
     "violation_count": 6,
-    "density_score": 47356.21987810596,
-    "cluster_size_km2": 0.0001266993019173382,
+    "density_score": 47356.21987810598,
+    "cluster_size_km2": 0.00012669930191733816,
     "polygon_vertices": [
       [
         13.041558,
@@ -16765,8 +16765,8 @@
       "longitude": 77.56936700380498
     },
     "violation_count": 95,
-    "density_score": 2293.9479583348584,
-    "cluster_size_km2": 0.041413319624286085,
+    "density_score": 2293.9479583348616,
+    "cluster_size_km2": 0.04141331962428603,
     "polygon_vertices": [
       [
         12.8937437,
@@ -16844,8 +16844,8 @@
       "longitude": 77.60666030835974
     },
     "violation_count": 634,
-    "density_score": 6436.72670186131,
-    "cluster_size_km2": 0.0984972687774154,
+    "density_score": 6436.726701861318,
+    "cluster_size_km2": 0.09849726877741527,
     "polygon_vertices": [
       [
         12.9120461,
@@ -16911,8 +16911,8 @@
       "longitude": 77.59233246642447
     },
     "violation_count": 688,
-    "density_score": 2373.9561934133917,
-    "cluster_size_km2": 0.2898115819950155,
+    "density_score": 2373.956193413388,
+    "cluster_size_km2": 0.28981158199501594,
     "polygon_vertices": [
       [
         13.0198079,
@@ -16982,8 +16982,8 @@
       "longitude": 77.50820399226518
     },
     "violation_count": 181,
-    "density_score": 4388.73562373051,
-    "cluster_size_km2": 0.04124194654636009,
+    "density_score": 4388.735623730522,
+    "cluster_size_km2": 0.04124194654635998,
     "polygon_vertices": [
       [
         12.9767067,
@@ -17045,8 +17045,8 @@
       "longitude": 77.58095856600002
     },
     "violation_count": 50,
-    "density_score": 43958.202797520826,
-    "cluster_size_km2": 0.0011374441359740923,
+    "density_score": 43958.20279752081,
+    "cluster_size_km2": 0.0011374441359740927,
     "polygon_vertices": [
       [
         13.0281149,
@@ -17104,8 +17104,8 @@
       "longitude": 77.64709991818181
     },
     "violation_count": 11,
-    "density_score": 43337.2755390082,
-    "cluster_size_km2": 0.0002538230625526706,
+    "density_score": 43337.27553900821,
+    "cluster_size_km2": 0.00025382306255267053,
     "polygon_vertices": [
       [
         12.8994583,
@@ -17163,8 +17163,8 @@
       "longitude": 77.55096740333335
     },
     "violation_count": 30,
-    "density_score": 43029.53616364725,
-    "cluster_size_km2": 0.0006971955236957673,
+    "density_score": 43029.53616364726,
+    "cluster_size_km2": 0.000697195523695767,
     "polygon_vertices": [
       [
         12.9614325,
@@ -17226,8 +17226,8 @@
       "longitude": 77.49966429687358
     },
     "violation_count": 10,
-    "density_score": 42549.225727808196,
-    "cluster_size_km2": 0.00023502190295943422,
+    "density_score": 42549.22572780821,
+    "cluster_size_km2": 0.00023502190295943416,
     "polygon_vertices": [
       [
         12.948705600014389,
@@ -17462,8 +17462,8 @@
       "longitude": 77.63302435143993
     },
     "violation_count": 72,
-    "density_score": 11491.116907923137,
-    "cluster_size_km2": 0.006265709467315221,
+    "density_score": 11491.116907923151,
+    "cluster_size_km2": 0.006265709467315213,
     "polygon_vertices": [
       [
         13.0015867,
@@ -17529,8 +17529,8 @@
       "longitude": 77.49582212
     },
     "violation_count": 5,
-    "density_score": 40830.12652672667,
-    "cluster_size_km2": 0.00012245859676009304,
+    "density_score": 40830.12652672669,
+    "cluster_size_km2": 0.000122458596760093,
     "polygon_vertices": [
       [
         12.9227144,
@@ -17576,8 +17576,8 @@
       "longitude": 77.56401761874999
     },
     "violation_count": 16,
-    "density_score": 40578.403174700805,
-    "cluster_size_km2": 0.00039429841364421736,
+    "density_score": 40578.40317470071,
+    "cluster_size_km2": 0.0003942984136442183,
     "polygon_vertices": [
       [
         13.000175,
@@ -17627,8 +17627,8 @@
       "longitude": 77.64029625458674
     },
     "violation_count": 729,
-    "density_score": 2385.2810637257535,
-    "cluster_size_km2": 0.30562436061992587,
+    "density_score": 2385.2810637257567,
+    "cluster_size_km2": 0.30562436061992543,
     "polygon_vertices": [
       [
         12.9783106,
@@ -17702,8 +17702,8 @@
       "longitude": 77.73536159711534
     },
     "violation_count": 104,
-    "density_score": 9462.055148697904,
-    "cluster_size_km2": 0.010991269694122603,
+    "density_score": 9462.055148697953,
+    "cluster_size_km2": 0.010991269694122544,
     "polygon_vertices": [
       [
         13.0362807,
@@ -17773,8 +17773,8 @@
       "longitude": 77.65494909814919
     },
     "violation_count": 412,
-    "density_score": 1641.9336752144927,
-    "cluster_size_km2": 0.2509236555771223,
+    "density_score": 1641.9336752144934,
+    "cluster_size_km2": 0.2509236555771222,
     "polygon_vertices": [
       [
         12.8688153,
@@ -17832,8 +17832,8 @@
       "longitude": 77.60282136918188
     },
     "violation_count": 58,
-    "density_score": 2665.4210136852557,
-    "cluster_size_km2": 0.021760164605218683,
+    "density_score": 2665.4210136852485,
+    "cluster_size_km2": 0.02176016460521874,
     "polygon_vertices": [
       [
         13.1082489,
@@ -18029,8 +18029,8 @@
       "longitude": 77.64502626568627
     },
     "violation_count": 102,
-    "density_score": 17224.284306350422,
-    "cluster_size_km2": 0.005921871596278379,
+    "density_score": 17224.284306350408,
+    "cluster_size_km2": 0.005921871596278383,
     "polygon_vertices": [
       [
         12.9155774,
@@ -18088,8 +18088,8 @@
       "longitude": 77.59607140371904
     },
     "violation_count": 242,
-    "density_score": 1503.6408970263874,
-    "cluster_size_km2": 0.16094268284307855,
+    "density_score": 1503.6408970263876,
+    "cluster_size_km2": 0.16094268284307853,
     "polygon_vertices": [
       [
         12.9171062,
@@ -18151,8 +18151,8 @@
       "longitude": 77.49879471176472
     },
     "violation_count": 17,
-    "density_score": 38054.55513431554,
-    "cluster_size_km2": 0.00044672707222558804,
+    "density_score": 38054.555134315524,
+    "cluster_size_km2": 0.00044672707222558826,
     "polygon_vertices": [
       [
         12.9251917,
@@ -18395,8 +18395,8 @@
       "longitude": 77.5597033875
     },
     "violation_count": 16,
-    "density_score": 37339.105476802804,
-    "cluster_size_km2": 0.0004285051769636024,
+    "density_score": 37339.10547680279,
+    "cluster_size_km2": 0.0004285051769636025,
     "polygon_vertices": [
       [
         12.917962,
@@ -18454,8 +18454,8 @@
       "longitude": 77.54282144901961
     },
     "violation_count": 102,
-    "density_score": 5429.035041895624,
-    "cluster_size_km2": 0.01878786915407075,
+    "density_score": 5429.035041895621,
+    "cluster_size_km2": 0.01878786915407076,
     "polygon_vertices": [
       [
         13.048002,
@@ -18517,8 +18517,8 @@
       "longitude": 77.65495921277342
     },
     "violation_count": 9,
-    "density_score": 36746.198967433236,
-    "cluster_size_km2": 0.00024492329146686326,
+    "density_score": 36746.19896743323,
+    "cluster_size_km2": 0.0002449232914668633,
     "polygon_vertices": [
       [
         12.9238051,
@@ -18568,8 +18568,8 @@
       "longitude": 77.53491409066666
     },
     "violation_count": 75,
-    "density_score": 21609.633164284558,
-    "cluster_size_km2": 0.0034706743714630318,
+    "density_score": 21609.633164284565,
+    "cluster_size_km2": 0.003470674371463031,
     "polygon_vertices": [
       [
         13.0557217,
@@ -19193,8 +19193,8 @@
       "longitude": 77.53538498571429
     },
     "violation_count": 28,
-    "density_score": 31792.38949279648,
-    "cluster_size_km2": 0.0008807139207433352,
+    "density_score": 31792.3894927965,
+    "cluster_size_km2": 0.0008807139207433345,
     "polygon_vertices": [
       [
         13.037604,
@@ -19449,8 +19449,8 @@
       "longitude": 77.65158863333342
     },
     "violation_count": 273,
-    "density_score": 765.281449013392,
-    "cluster_size_km2": 0.35673150100783724,
+    "density_score": 765.2814490133921,
+    "cluster_size_km2": 0.3567315010078372,
     "polygon_vertices": [
       [
         12.9091933,
@@ -19504,8 +19504,8 @@
       "longitude": 77.57413189285714
     },
     "violation_count": 14,
-    "density_score": 30145.207093264897,
-    "cluster_size_km2": 0.00046441877001163174,
+    "density_score": 30145.2070932649,
+    "cluster_size_km2": 0.0004644187700116317,
     "polygon_vertices": [
       [
         13.0141952,
@@ -19559,8 +19559,8 @@
       "longitude": 77.68789817747434
     },
     "violation_count": 293,
-    "density_score": 5107.850636603007,
-    "cluster_size_km2": 0.057362679695516824,
+    "density_score": 5107.850636602841,
+    "cluster_size_km2": 0.057362679695518684,
     "polygon_vertices": [
       [
         12.8180087,
@@ -19685,8 +19685,8 @@
       "longitude": 77.54925481901562
     },
     "violation_count": 40,
-    "density_score": 28826.844547631055,
-    "cluster_size_km2": 0.0013875955078575235,
+    "density_score": 28826.844547630943,
+    "cluster_size_km2": 0.001387595507857529,
     "polygon_vertices": [
       [
         12.8827779,
@@ -19744,8 +19744,8 @@
       "longitude": 77.76139586363635
     },
     "violation_count": 44,
-    "density_score": 4738.19483519106,
-    "cluster_size_km2": 0.009286236959528866,
+    "density_score": 4738.194835191063,
+    "cluster_size_km2": 0.009286236959528859,
     "polygon_vertices": [
       [
         13.0168854,
@@ -19878,8 +19878,8 @@
       "longitude": 77.66033118571428
     },
     "violation_count": 7,
-    "density_score": 27897.124440425767,
-    "cluster_size_km2": 0.00025092191902962907,
+    "density_score": 27897.12444042576,
+    "cluster_size_km2": 0.0002509219190296291,
     "polygon_vertices": [
       [
         12.8610562,
@@ -19937,8 +19937,8 @@
       "longitude": 77.69434148571429
     },
     "violation_count": 7,
-    "density_score": 27242.462815444465,
-    "cluster_size_km2": 0.00025695180525424143,
+    "density_score": 27242.462815444487,
+    "cluster_size_km2": 0.0002569518052542412,
     "polygon_vertices": [
       [
         12.8118159,
@@ -19988,8 +19988,8 @@
       "longitude": 77.6134726604651
     },
     "violation_count": 43,
-    "density_score": 26362.544826734244,
-    "cluster_size_km2": 0.001631102015477418,
+    "density_score": 26362.544826734273,
+    "cluster_size_km2": 0.001631102015477416,
     "polygon_vertices": [
       [
         13.0422101,
@@ -20106,8 +20106,8 @@
       "longitude": 77.76756326
     },
     "violation_count": 5,
-    "density_score": 25004.29177374807,
-    "cluster_size_km2": 0.00019996567170318675,
+    "density_score": 25004.291773748075,
+    "cluster_size_km2": 0.00019996567170318672,
     "polygon_vertices": [
       [
         13.0567573,
@@ -20157,8 +20157,8 @@
       "longitude": 77.58316149477673
     },
     "violation_count": 588,
-    "density_score": 3719.3249805444157,
-    "cluster_size_km2": 0.1580932032225728,
+    "density_score": 3719.3249805444134,
+    "cluster_size_km2": 0.15809320322257292,
     "polygon_vertices": [
       [
         13.0004265,
@@ -20421,8 +20421,8 @@
       "longitude": 77.6720265888889
     },
     "violation_count": 9,
-    "density_score": 24611.294466664487,
-    "cluster_size_km2": 0.000365685763184473,
+    "density_score": 24611.294466664483,
+    "cluster_size_km2": 0.00036568576318447306,
     "polygon_vertices": [
       [
         12.8795068,
@@ -20606,8 +20606,8 @@
       "longitude": 77.62758465833335
     },
     "violation_count": 36,
-    "density_score": 22781.124061360522,
-    "cluster_size_km2": 0.0015802556495032767,
+    "density_score": 22781.124061360573,
+    "cluster_size_km2": 0.0015802556495032732,
     "polygon_vertices": [
       [
         12.9503456,
@@ -20669,8 +20669,8 @@
       "longitude": 77.56651447777779
     },
     "violation_count": 18,
-    "density_score": 23268.495675644146,
-    "cluster_size_km2": 0.0007735781569601492,
+    "density_score": 23268.49567564415,
+    "cluster_size_km2": 0.0007735781569601491,
     "polygon_vertices": [
       [
         12.8720269,
@@ -20791,8 +20791,8 @@
       "longitude": 77.5469486216346
     },
     "violation_count": 208,
-    "density_score": 10479.380782210153,
-    "cluster_size_km2": 0.01984850100619512,
+    "density_score": 10479.380782210137,
+    "cluster_size_km2": 0.019848501006195146,
     "polygon_vertices": [
       [
         13.057397,
@@ -20972,8 +20972,8 @@
       "longitude": 77.65414344285715
     },
     "violation_count": 14,
-    "density_score": 22514.254796935853,
-    "cluster_size_km2": 0.0006218282650823234,
+    "density_score": 22514.254796935857,
+    "cluster_size_km2": 0.0006218282650823233,
     "polygon_vertices": [
       [
         12.9718317,
@@ -21267,8 +21267,8 @@
       "longitude": 77.7456624545455
     },
     "violation_count": 99,
-    "density_score": 7668.760989420193,
-    "cluster_size_km2": 0.012909516952814176,
+    "density_score": 7668.760989420194,
+    "cluster_size_km2": 0.012909516952814174,
     "polygon_vertices": [
       [
         12.9850184,
@@ -21334,8 +21334,8 @@
       "longitude": 77.59735667368422
     },
     "violation_count": 19,
-    "density_score": 18546.74565790524,
-    "cluster_size_km2": 0.0010244384837348307,
+    "density_score": 18546.74565790523,
+    "cluster_size_km2": 0.0010244384837348312,
     "polygon_vertices": [
       [
         13.0950182,
@@ -21468,8 +21468,8 @@
       "longitude": 77.5318145
     },
     "violation_count": 5,
-    "density_score": 18287.509548366266,
-    "cluster_size_km2": 0.0002734106569719703,
+    "density_score": 18287.50954836627,
+    "cluster_size_km2": 0.0002734106569719702,
     "polygon_vertices": [
       [
         12.9391684,
@@ -21531,8 +21531,8 @@
       "longitude": 77.60082299967597
     },
     "violation_count": 617,
-    "density_score": 5483.447441769908,
-    "cluster_size_km2": 0.11252045479638063,
+    "density_score": 5483.447441769909,
+    "cluster_size_km2": 0.11252045479638062,
     "polygon_vertices": [
       [
         12.9055768,
@@ -21606,8 +21606,8 @@
       "longitude": 77.65450890909091
     },
     "violation_count": 11,
-    "density_score": 17859.006483189267,
-    "cluster_size_km2": 0.0006159357190644581,
+    "density_score": 17859.00648318927,
+    "cluster_size_km2": 0.000615935719064458,
     "polygon_vertices": [
       [
         12.9744957,
@@ -21665,8 +21665,8 @@
       "longitude": 77.58120000769233
     },
     "violation_count": 13,
-    "density_score": 17820.928569377258,
-    "cluster_size_km2": 0.0007294793842751078,
+    "density_score": 17820.9285693773,
+    "cluster_size_km2": 0.000729479384275106,
     "polygon_vertices": [
       [
         13.0937046,
@@ -21724,8 +21724,8 @@
       "longitude": 77.72729565555555
     },
     "violation_count": 18,
-    "density_score": 17695.890167922207,
-    "cluster_size_km2": 0.0010171853367754882,
+    "density_score": 17695.89016792219,
+    "cluster_size_km2": 0.001017185336775489,
     "polygon_vertices": [
       [
         12.9813263,
@@ -21854,8 +21854,8 @@
       "longitude": 77.62454314731973
     },
     "violation_count": 638,
-    "density_score": 3132.911263897501,
-    "cluster_size_km2": 0.20364445279764978,
+    "density_score": 3132.911263897502,
+    "cluster_size_km2": 0.20364445279764973,
     "polygon_vertices": [
       [
         13.0311898,
@@ -21925,8 +21925,8 @@
       "longitude": 77.70137299166667
     },
     "violation_count": 12,
-    "density_score": 16917.160635415774,
-    "cluster_size_km2": 0.0007093388931283312,
+    "density_score": 16917.160635415763,
+    "cluster_size_km2": 0.0007093388931283316,
     "polygon_vertices": [
       [
         13.0209002,
@@ -21984,8 +21984,8 @@
       "longitude": 77.75711209982488
     },
     "violation_count": 173,
-    "density_score": 2471.2904436278527,
-    "cluster_size_km2": 0.07000391250897896,
+    "density_score": 2471.290443627853,
+    "cluster_size_km2": 0.07000391250897894,
     "polygon_vertices": [
       [
         13.000556,
@@ -22157,8 +22157,8 @@
       "longitude": 77.60917686
     },
     "violation_count": 5,
-    "density_score": 15665.773873759228,
-    "cluster_size_km2": 0.00031916712447734177,
+    "density_score": 15665.773873759234,
+    "cluster_size_km2": 0.00031916712447734166,
     "polygon_vertices": [
       [
         13.0232972,
@@ -22220,8 +22220,8 @@
       "longitude": 77.7137137818182
     },
     "violation_count": 11,
-    "density_score": 14951.01298893726,
-    "cluster_size_km2": 0.0007357361008340543,
+    "density_score": 14951.012988937264,
+    "cluster_size_km2": 0.0007357361008340542,
     "polygon_vertices": [
       [
         12.9612212,
@@ -22271,8 +22271,8 @@
       "longitude": 77.57289108749998
     },
     "violation_count": 8,
-    "density_score": 15147.548747524552,
-    "cluster_size_km2": 0.0005281382574396652,
+    "density_score": 15147.548747524557,
+    "cluster_size_km2": 0.000528138257439665,
     "polygon_vertices": [
       [
         12.9293367,
@@ -22322,8 +22322,8 @@
       "longitude": 77.5383577784134
     },
     "violation_count": 124,
-    "density_score": 5296.851011857603,
-    "cluster_size_km2": 0.02341013551682158,
+    "density_score": 5296.85101185759,
+    "cluster_size_km2": 0.02341013551682164,
     "polygon_vertices": [
       [
         13.0177944,
@@ -22385,8 +22385,8 @@
       "longitude": 77.59508839411765
     },
     "violation_count": 17,
-    "density_score": 14343.070071539367,
-    "cluster_size_km2": 0.0011852413684942332,
+    "density_score": 14343.07007153937,
+    "cluster_size_km2": 0.001185241368494233,
     "polygon_vertices": [
       [
         12.9061477,
@@ -22444,8 +22444,8 @@
       "longitude": 77.56444826
     },
     "violation_count": 5,
-    "density_score": 14523.577768088568,
-    "cluster_size_km2": 0.00034426778854629596,
+    "density_score": 14523.577768088566,
+    "cluster_size_km2": 0.000344267788546296,
     "polygon_vertices": [
       [
         12.9472932,
@@ -22495,8 +22495,8 @@
       "longitude": 77.67215296001051
     },
     "violation_count": 13,
-    "density_score": 14100.006710376836,
-    "cluster_size_km2": 0.0009219853768177791,
+    "density_score": 14100.006710376849,
+    "cluster_size_km2": 0.0009219853768177782,
     "polygon_vertices": [
       [
         12.8885207,
@@ -22597,8 +22597,8 @@
       "longitude": 77.55073143625387
     },
     "violation_count": 331,
-    "density_score": 6260.650793782006,
-    "cluster_size_km2": 0.052869902970589695,
+    "density_score": 6260.650793782009,
+    "cluster_size_km2": 0.05286990297058967,
     "polygon_vertices": [
       [
         12.9272033,
@@ -22770,8 +22770,8 @@
       "longitude": 77.70988356000001
     },
     "violation_count": 5,
-    "density_score": 13080.519241658529,
-    "cluster_size_km2": 0.00038224782270692423,
+    "density_score": 13080.519241658527,
+    "cluster_size_km2": 0.0003822478227069243,
     "polygon_vertices": [
       [
         12.9634626,
@@ -22825,8 +22825,8 @@
       "longitude": 77.53024603125
     },
     "violation_count": 16,
-    "density_score": 12670.835097557489,
-    "cluster_size_km2": 0.0012627423430902564,
+    "density_score": 12670.83509755748,
+    "cluster_size_km2": 0.0012627423430902572,
     "polygon_vertices": [
       [
         13.033788333333332,
@@ -22892,8 +22892,8 @@
       "longitude": 77.58771341373384
     },
     "violation_count": 233,
-    "density_score": 5616.096063671108,
-    "cluster_size_km2": 0.041487894323462386,
+    "density_score": 5616.096063671076,
+    "cluster_size_km2": 0.04148789432346262,
     "polygon_vertices": [
       [
         13.0992724,
@@ -22951,8 +22951,8 @@
       "longitude": 77.68876644
     },
     "violation_count": 5,
-    "density_score": 12669.579987968962,
-    "cluster_size_km2": 0.0003946460738831123,
+    "density_score": 12669.579987968966,
+    "cluster_size_km2": 0.0003946460738831122,
     "polygon_vertices": [
       [
         12.9172033,
@@ -23289,8 +23289,8 @@
       "longitude": 77.65833458
     },
     "violation_count": 5,
-    "density_score": 10480.18462882195,
-    "cluster_size_km2": 0.00047709083161085846,
+    "density_score": 10480.184628821948,
+    "cluster_size_km2": 0.0004770908316108585,
     "polygon_vertices": [
       [
         12.8988722,
@@ -23340,8 +23340,8 @@
       "longitude": 77.64833924
     },
     "violation_count": 15,
-    "density_score": 10094.282847276481,
-    "cluster_size_km2": 0.0014859896663235587,
+    "density_score": 10094.282847276489,
+    "cluster_size_km2": 0.0014859896663235576,
     "polygon_vertices": [
       [
         13.0578725,
@@ -23446,8 +23446,8 @@
       "longitude": 77.51537028571428
     },
     "violation_count": 14,
-    "density_score": 9678.788752707827,
-    "cluster_size_km2": 0.0014464619858640091,
+    "density_score": 9678.788752707838,
+    "cluster_size_km2": 0.0014464619858640074,
     "polygon_vertices": [
       [
         13.051234,
@@ -23509,8 +23509,8 @@
       "longitude": 77.55342078210681
     },
     "violation_count": 8,
-    "density_score": 9694.088026627614,
-    "cluster_size_km2": 0.0008252452399880925,
+    "density_score": 9694.088026627613,
+    "cluster_size_km2": 0.0008252452399880926,
     "polygon_vertices": [
       [
         12.923528,
@@ -23560,8 +23560,8 @@
       "longitude": 77.51417526212123
     },
     "violation_count": 44,
-    "density_score": 9010.511288827229,
-    "cluster_size_km2": 0.004883185713840536,
+    "density_score": 9010.511288827243,
+    "cluster_size_km2": 0.004883185713840528,
     "polygon_vertices": [
       [
         13.0360651,
@@ -23624,7 +23624,7 @@
     },
     "violation_count": 7,
     "density_score": 9417.173915618407,
-    "cluster_size_km2": 0.0007433227911815967,
+    "cluster_size_km2": 0.0007433227911815966,
     "polygon_vertices": [
       [
         13.2424971,
@@ -23678,8 +23678,8 @@
       "longitude": 77.56755236666667
     },
     "violation_count": 36,
-    "density_score": 8619.177239090564,
-    "cluster_size_km2": 0.00417673276710556,
+    "density_score": 8619.177239090566,
+    "cluster_size_km2": 0.0041767327671055595,
     "polygon_vertices": [
       [
         13.0976623,
@@ -23784,8 +23784,8 @@
       "longitude": 77.5570976375
     },
     "violation_count": 8,
-    "density_score": 8559.20758264952,
-    "cluster_size_km2": 0.0009346659632624056,
+    "density_score": 8559.207582649522,
+    "cluster_size_km2": 0.0009346659632624055,
     "polygon_vertices": [
       [
         12.9224483,
@@ -23839,8 +23839,8 @@
       "longitude": 77.48825807777779
     },
     "violation_count": 9,
-    "density_score": 8774.86007964823,
-    "cluster_size_km2": 0.0010256573800958883,
+    "density_score": 8774.860079648231,
+    "cluster_size_km2": 0.001025657380095888,
     "polygon_vertices": [
       [
         12.9331135,
@@ -23894,8 +23894,8 @@
       "longitude": 77.4723508581395
     },
     "violation_count": 43,
-    "density_score": 8327.80637207876,
-    "cluster_size_km2": 0.005163424565701865,
+    "density_score": 8327.806372078756,
+    "cluster_size_km2": 0.005163424565701868,
     "polygon_vertices": [
       [
         13.0568225,
@@ -24013,7 +24013,7 @@
     },
     "violation_count": 6,
     "density_score": 8697.000629400467,
-    "cluster_size_km2": 0.0006898930166472362,
+    "cluster_size_km2": 0.0006898930166472361,
     "polygon_vertices": [
       [
         12.9088167,
@@ -24177,8 +24177,8 @@
       "longitude": 77.50925494
     },
     "violation_count": 10,
-    "density_score": 8134.980821500387,
-    "cluster_size_km2": 0.0012292591979529259,
+    "density_score": 8134.980821500386,
+    "cluster_size_km2": 0.001229259197952926,
     "polygon_vertices": [
       [
         12.9668163,
@@ -24354,8 +24354,8 @@
       "longitude": 77.62129048
     },
     "violation_count": 5,
-    "density_score": 7625.060183600852,
-    "cluster_size_km2": 0.0006557325292662549,
+    "density_score": 7625.060183600853,
+    "cluster_size_km2": 0.0006557325292662548,
     "polygon_vertices": [
       [
         12.9961153,
@@ -24476,8 +24476,8 @@
       "longitude": 77.57057345000001
     },
     "violation_count": 22,
-    "density_score": 7580.780625945068,
-    "cluster_size_km2": 0.002902075800044318,
+    "density_score": 7580.780625945077,
+    "cluster_size_km2": 0.0029020758000443147,
     "polygon_vertices": [
       [
         13.0446866,
@@ -24594,8 +24594,8 @@
       "longitude": 77.4883872625
     },
     "violation_count": 8,
-    "density_score": 7645.319761419665,
-    "cluster_size_km2": 0.0010463918121999484,
+    "density_score": 7645.319761419663,
+    "cluster_size_km2": 0.0010463918121999486,
     "polygon_vertices": [
       [
         12.9494592,
@@ -24645,8 +24645,8 @@
       "longitude": 77.61574693611111
     },
     "violation_count": 36,
-    "density_score": 6556.291555480295,
-    "cluster_size_km2": 0.005490908952929068,
+    "density_score": 6556.291555480304,
+    "cluster_size_km2": 0.005490908952929061,
     "polygon_vertices": [
       [
         12.9160937,
@@ -24712,8 +24712,8 @@
       "longitude": 77.61873314347828
     },
     "violation_count": 23,
-    "density_score": 6626.68131496335,
-    "cluster_size_km2": 0.0034708172774304004,
+    "density_score": 6626.681314963357,
+    "cluster_size_km2": 0.0034708172774303965,
     "polygon_vertices": [
       [
         13.0186374,
@@ -24775,8 +24775,8 @@
       "longitude": 77.53000145205482
     },
     "violation_count": 73,
-    "density_score": 6070.345790547649,
-    "cluster_size_km2": 0.012025674075053663,
+    "density_score": 6070.345790547646,
+    "cluster_size_km2": 0.01202567407505367,
     "polygon_vertices": [
       [
         12.8627036,
@@ -24881,8 +24881,8 @@
       "longitude": 77.64766271666666
     },
     "violation_count": 6,
-    "density_score": 6619.543015918889,
-    "cluster_size_km2": 0.0009064069809004954,
+    "density_score": 6619.543015918888,
+    "cluster_size_km2": 0.0009064069809004955,
     "polygon_vertices": [
       [
         12.8598974,
@@ -24932,8 +24932,8 @@
       "longitude": 77.55846245833332
     },
     "violation_count": 6,
-    "density_score": 6579.405794999768,
-    "cluster_size_km2": 0.0009119364555017863,
+    "density_score": 6579.405794999766,
+    "cluster_size_km2": 0.0009119364555017865,
     "polygon_vertices": [
       [
         12.9111766,
@@ -24983,8 +24983,8 @@
       "longitude": 77.56798955303032
     },
     "violation_count": 66,
-    "density_score": 6077.262233697169,
-    "cluster_size_km2": 0.01086015338190338,
+    "density_score": 6077.262233697171,
+    "cluster_size_km2": 0.010860153381903376,
     "polygon_vertices": [
       [
         12.989516,
@@ -25042,8 +25042,8 @@
       "longitude": 77.51948806725146
     },
     "violation_count": 57,
-    "density_score": 5876.1298503466605,
-    "cluster_size_km2": 0.009700262154117867,
+    "density_score": 5876.129850346679,
+    "cluster_size_km2": 0.009700262154117838,
     "polygon_vertices": [
       [
         13.0248894,
@@ -25361,8 +25361,8 @@
       "longitude": 77.57664386056338
     },
     "violation_count": 142,
-    "density_score": 4274.463816121811,
-    "cluster_size_km2": 0.033220540893205065,
+    "density_score": 4274.463816121809,
+    "cluster_size_km2": 0.03322054089320508,
     "polygon_vertices": [
       [
         13.0996426,
@@ -25424,8 +25424,8 @@
       "longitude": 77.58054336932497
     },
     "violation_count": 150,
-    "density_score": 4173.0019892482205,
-    "cluster_size_km2": 0.03594534591320024,
+    "density_score": 4173.00198924822,
+    "cluster_size_km2": 0.03594534591320025,
     "polygon_vertices": [
       [
         12.9230817,
@@ -25605,8 +25605,8 @@
       "longitude": 77.601330075
     },
     "violation_count": 24,
-    "density_score": 5160.441007763374,
-    "cluster_size_km2": 0.004650765305502838,
+    "density_score": 5160.441007763371,
+    "cluster_size_km2": 0.00465076530550284,
     "polygon_vertices": [
       [
         13.0219291,
@@ -25735,8 +25735,8 @@
       "longitude": 77.58250393571429
     },
     "violation_count": 28,
-    "density_score": 5477.211005899921,
-    "cluster_size_km2": 0.005112090801292678,
+    "density_score": 5477.21100589992,
+    "cluster_size_km2": 0.005112090801292679,
     "polygon_vertices": [
       [
         12.9871862,
@@ -25849,8 +25849,8 @@
       "longitude": 77.63671938499998
     },
     "violation_count": 20,
-    "density_score": 5516.98368897372,
-    "cluster_size_km2": 0.0036251693185122393,
+    "density_score": 5516.983688973717,
+    "cluster_size_km2": 0.003625169318512241,
     "polygon_vertices": [
       [
         12.9657367,
@@ -25920,8 +25920,8 @@
       "longitude": 77.75757687142857
     },
     "violation_count": 21,
-    "density_score": 5021.7815697288015,
-    "cluster_size_km2": 0.004181782841091213,
+    "density_score": 5021.781569728802,
+    "cluster_size_km2": 0.0041817828410912125,
     "polygon_vertices": [
       [
         12.9929,
@@ -25987,8 +25987,8 @@
       "longitude": 77.56284756
     },
     "violation_count": 50,
-    "density_score": 4749.626228647175,
-    "cluster_size_km2": 0.010527144156823764,
+    "density_score": 4749.626228647178,
+    "cluster_size_km2": 0.010527144156823758,
     "polygon_vertices": [
       [
         13.01995,
@@ -26058,8 +26058,8 @@
       "longitude": 77.65064846808511
     },
     "violation_count": 47,
-    "density_score": 4430.797037626889,
-    "cluster_size_km2": 0.010607572317321253,
+    "density_score": 4430.797037626891,
+    "cluster_size_km2": 0.010607572317321247,
     "polygon_vertices": [
       [
         13.0626956,
@@ -26114,7 +26114,7 @@
     },
     "violation_count": 14,
     "density_score": 4597.5392505718755,
-    "cluster_size_km2": 0.003045107227362676,
+    "cluster_size_km2": 0.0030451072273626765,
     "polygon_vertices": [
       [
         12.9092733,
@@ -26165,7 +26165,7 @@
     },
     "violation_count": 5,
     "density_score": 4460.516930470778,
-    "cluster_size_km2": 0.001120946311366715,
+    "cluster_size_km2": 0.0011209463113667148,
     "polygon_vertices": [
       [
         13.0140315,
@@ -26211,8 +26211,8 @@
       "longitude": 77.493650175
     },
     "violation_count": 8,
-    "density_score": 4337.2248642077775,
-    "cluster_size_km2": 0.0018444974034015763,
+    "density_score": 4337.224864207777,
+    "cluster_size_km2": 0.0018444974034015767,
     "polygon_vertices": [
       [
         12.9879714,
@@ -26321,8 +26321,8 @@
       "longitude": 77.49342903473686
     },
     "violation_count": 95,
-    "density_score": 2768.5105756049575,
-    "cluster_size_km2": 0.03431447971956589,
+    "density_score": 2768.5105756049525,
+    "cluster_size_km2": 0.03431447971956595,
     "polygon_vertices": [
       [
         12.935085,
@@ -26392,8 +26392,8 @@
       "longitude": 77.60562266052634
     },
     "violation_count": 38,
-    "density_score": 3675.019532954496,
-    "cluster_size_km2": 0.010340081095963665,
+    "density_score": 3675.0195329544936,
+    "cluster_size_km2": 0.010340081095963672,
     "polygon_vertices": [
       [
         12.9977083,
@@ -26585,8 +26585,8 @@
       "longitude": 77.59509247
     },
     "violation_count": 10,
-    "density_score": 3975.5932137611653,
-    "cluster_size_km2": 0.0025153478895642246,
+    "density_score": 3975.593213761164,
+    "cluster_size_km2": 0.0025153478895642255,
     "polygon_vertices": [
       [
         12.9103405,
@@ -26648,8 +26648,8 @@
       "longitude": 77.65259156339287
     },
     "violation_count": 112,
-    "density_score": 2109.0271778873766,
-    "cluster_size_km2": 0.05310505297147995,
+    "density_score": 2109.027177887378,
+    "cluster_size_km2": 0.05310505297147992,
     "polygon_vertices": [
       [
         12.9814675,
@@ -26723,8 +26723,8 @@
       "longitude": 77.49737091176469
     },
     "violation_count": 17,
-    "density_score": 3190.5685655691855,
-    "cluster_size_km2": 0.005328203939402651,
+    "density_score": 3190.568565569186,
+    "cluster_size_km2": 0.00532820393940265,
     "polygon_vertices": [
       [
         12.9699916,
@@ -26841,8 +26841,8 @@
       "longitude": 77.63238044761904
     },
     "violation_count": 21,
-    "density_score": 3142.1675321209486,
-    "cluster_size_km2": 0.0066832846388127165,
+    "density_score": 3142.167532120948,
+    "cluster_size_km2": 0.006683284638812718,
     "polygon_vertices": [
       [
         12.9398617,
@@ -26888,8 +26888,8 @@
       "longitude": 77.55655736483283
     },
     "violation_count": 9,
-    "density_score": 3108.2698588719027,
-    "cluster_size_km2": 0.0028955014875273436,
+    "density_score": 3108.269858871902,
+    "cluster_size_km2": 0.002895501487527344,
     "polygon_vertices": [
       [
         12.8852416,
@@ -26947,8 +26947,8 @@
       "longitude": 77.58144459473687
     },
     "violation_count": 19,
-    "density_score": 2714.378919153869,
-    "cluster_size_km2": 0.006999759637804258,
+    "density_score": 2714.37891915387,
+    "cluster_size_km2": 0.006999759637804256,
     "polygon_vertices": [
       [
         12.8910123,
@@ -27006,8 +27006,8 @@
       "longitude": 77.60987856428574
     },
     "violation_count": 14,
-    "density_score": 3051.096959212915,
-    "cluster_size_km2": 0.004588513635309561,
+    "density_score": 3051.0969592129163,
+    "cluster_size_km2": 0.004588513635309559,
     "polygon_vertices": [
       [
         12.8812001,
@@ -27065,8 +27065,8 @@
       "longitude": 77.6496604965666
     },
     "violation_count": 15,
-    "density_score": 2986.56136323975,
-    "cluster_size_km2": 0.005022498511039586,
+    "density_score": 2986.561363239749,
+    "cluster_size_km2": 0.005022498511039588,
     "polygon_vertices": [
       [
         12.88294554978205,
@@ -27132,8 +27132,8 @@
       "longitude": 77.59057125384615
     },
     "violation_count": 13,
-    "density_score": 3054.264866229329,
-    "cluster_size_km2": 0.004256343365547491,
+    "density_score": 3054.2648662293304,
+    "cluster_size_km2": 0.004256343365547489,
     "polygon_vertices": [
       [
         13.0100208,
@@ -27199,8 +27199,8 @@
       "longitude": 77.60096885
     },
     "violation_count": 6,
-    "density_score": 2780.1714982511025,
-    "cluster_size_km2": 0.0021581402455835424,
+    "density_score": 2780.1714982511035,
+    "cluster_size_km2": 0.002158140245583542,
     "polygon_vertices": [
       [
         12.9167933,
@@ -27250,8 +27250,8 @@
       "longitude": 77.6339695375
     },
     "violation_count": 8,
-    "density_score": 3194.474428655654,
-    "cluster_size_km2": 0.002504324319592904,
+    "density_score": 3194.474428655653,
+    "cluster_size_km2": 0.0025043243195929043,
     "polygon_vertices": [
       [
         13.0785293,
@@ -27301,8 +27301,8 @@
       "longitude": 77.60694492307692
     },
     "violation_count": 13,
-    "density_score": 2667.7954373459506,
-    "cluster_size_km2": 0.00487293733920357,
+    "density_score": 2667.795437345951,
+    "cluster_size_km2": 0.004872937339203569,
     "polygon_vertices": [
       [
         13.1131552,
@@ -27419,8 +27419,8 @@
       "longitude": 77.5639052677419
     },
     "violation_count": 93,
-    "density_score": 1557.389005439267,
-    "cluster_size_km2": 0.05971533102853068,
+    "density_score": 1557.3890054392664,
+    "cluster_size_km2": 0.05971533102853071,
     "polygon_vertices": [
       [
         13.009973,
@@ -27482,8 +27482,8 @@
       "longitude": 77.56727645714285
     },
     "violation_count": 14,
-    "density_score": 2500.707843967055,
-    "cluster_size_km2": 0.005598414878321324,
+    "density_score": 2500.707843967057,
+    "cluster_size_km2": 0.005598414878321319,
     "polygon_vertices": [
       [
         12.9151519,
@@ -27643,8 +27643,8 @@
       "longitude": 77.64083569999997
     },
     "violation_count": 84,
-    "density_score": 1288.4938744903682,
-    "cluster_size_km2": 0.06519239374205339,
+    "density_score": 1288.493874490369,
+    "cluster_size_km2": 0.06519239374205334,
     "polygon_vertices": [
       [
         12.958245,
@@ -27824,8 +27824,8 @@
       "longitude": 77.63294792000002
     },
     "violation_count": 10,
-    "density_score": 1814.7301616976756,
-    "cluster_size_km2": 0.00551046112037121,
+    "density_score": 1814.730161697676,
+    "cluster_size_km2": 0.005510461120371208,
     "polygon_vertices": [
       [
         13.0687052,
@@ -28048,8 +28048,8 @@
       "longitude": 77.7244304
     },
     "violation_count": 9,
-    "density_score": 1953.8832315532134,
-    "cluster_size_km2": 0.004606211801534102,
+    "density_score": 1953.8832315532131,
+    "cluster_size_km2": 0.004606211801534103,
     "polygon_vertices": [
       [
         12.9800098,
@@ -28390,8 +28390,8 @@
       "longitude": 77.65960579160102
     },
     "violation_count": 32,
-    "density_score": 909.2175556785024,
-    "cluster_size_km2": 0.03519509692718157,
+    "density_score": 909.2175556785028,
+    "cluster_size_km2": 0.035195096927181556,
     "polygon_vertices": [
       [
         13.0140548,
@@ -28771,8 +28771,8 @@
       "longitude": 77.60112247272727
     },
     "violation_count": 11,
-    "density_score": 1081.510287849511,
-    "cluster_size_km2": 0.010170961962712848,
+    "density_score": 1081.5102878495109,
+    "cluster_size_km2": 0.01017096196271285,
     "polygon_vertices": [
       [
         13.0437028,
@@ -28889,8 +28889,8 @@
       "longitude": 77.47665541250001
     },
     "violation_count": 8,
-    "density_score": 529.4516817610028,
-    "cluster_size_km2": 0.015109971836129216,
+    "density_score": 529.4516817610026,
+    "cluster_size_km2": 0.015109971836129218,
     "polygon_vertices": [
       [
         13.0581289,
@@ -28944,8 +28944,8 @@
       "longitude": 77.72042583571428
     },
     "violation_count": 14,
-    "density_score": 563.8956093400953,
-    "cluster_size_km2": 0.024827290314219052,
+    "density_score": 563.8956093400955,
+    "cluster_size_km2": 0.02482729031421905,
     "polygon_vertices": [
       [
         12.9820185,

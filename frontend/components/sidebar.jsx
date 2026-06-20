@@ -3,28 +3,23 @@
 import React from "react"
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
-import { 
-  LayoutDashboard, 
-  Map, 
-  AlertOctagon, 
-  FileSpreadsheet, 
-  ShieldAlert, 
-  Users, 
-  BarChart3, 
-  Activity,
-  LogOut,
-  X
+import {
+  LayoutDashboard, Map, AlertOctagon, FileSpreadsheet,
+  ShieldAlert, Users, BarChart3, LogOut, X, Sun, Moon, Sparkles
 } from "lucide-react"
+import { Logo } from "@/components/logo"
+import { useTheme } from "@/components/theme-provider"
 
 export function Sidebar({ isOpen, onClose }) {
   const pathname = usePathname()
   const router = useRouter()
-  
+  const { theme, toggleTheme } = useTheme()
+
   const navItems = [
-    { name: "Command Center", path: "/", icon: LayoutDashboard },
+    { name: "Dashboard", path: "/", icon: LayoutDashboard },
     { name: "Hotspot Map", path: "/map", icon: Map },
-    { name: "Recommendations", path: "/recommendations", icon: AlertOctagon },
-    { name: "Violation Records", path: "/records", icon: FileSpreadsheet },
+    { name: "AI Actions", path: "/recommendations", icon: AlertOctagon },
+    { name: "Records", path: "/records", icon: FileSpreadsheet },
     { name: "Precinct Health", path: "/stations", icon: ShieldAlert },
     { name: "Repeat Offenders", path: "/offenders", icon: Users },
     { name: "Analytics", path: "/analytics", icon: BarChart3 },
@@ -41,40 +36,57 @@ export function Sidebar({ isOpen, onClose }) {
 
   return (
     <>
-      {/* Backdrop overlay for mobile drawer */}
       {isOpen && (
-        <div 
-          onClick={onClose} 
-          className="fixed inset-0 bg-slate-900/30 backdrop-blur-[2px] z-40 md:hidden transition-opacity duration-300"
+        <div
+          onClick={onClose}
+          className="fixed inset-0 bg-black/40 backdrop-blur-sm z-40 md:hidden transition-opacity duration-300"
         />
       )}
 
-      {/* Sidebar Aside Panel */}
-      <aside className={`w-64 bg-white border-r border-slate-200 h-screen fixed md:sticky top-0 left-0 flex flex-col justify-between p-4 z-50 shadow-sm shrink-0 transition-transform duration-300 ease-in-out md:translate-x-0 ${
+      <aside className={`w-64 bg-card border-r border-border h-screen fixed md:sticky top-0 left-0 flex flex-col justify-between z-50 shrink-0 transition-transform duration-300 ease-in-out md:translate-x-0 ${
         isOpen ? "translate-x-0" : "-translate-x-full"
       }`}>
-        <div className="flex flex-col space-y-6">
-          {/* Logo & Close Button Container */}
-          <div className="flex items-center justify-between px-2 pt-1">
-            <div className="flex items-center space-x-2.5">
-              <Activity className="h-5.5 w-5.5 text-emerald-600 animate-pulse" />
-              <span className="font-mono text-base font-bold tracking-tight text-slate-800">
-                PARKWATCH <span className="text-emerald-600">AI</span>
-              </span>
-            </div>
-            {/* Close trigger for drawer layout */}
-            <button 
+        <div className="flex flex-col space-y-5 p-4">
+          {/* Logo */}
+          <div className="flex items-center justify-between px-1 pt-1">
+            <Link href="/" onClick={() => onClose?.()}>
+              <Logo size="sm" />
+            </Link>
+            <button
               type="button"
               onClick={onClose}
-              className="p-1 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded-lg md:hidden cursor-pointer transition-colors"
+              className="p-1.5 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg md:hidden transition-colors"
               aria-label="Close navigation sidebar"
             >
               <X className="h-4 w-4" />
             </button>
           </div>
-          
-          {/* Navigation links */}
-          <nav className="flex flex-col space-y-1">
+
+          {/* Theme toggle */}
+          <div className="px-1">
+            <button
+              type="button"
+              onClick={toggleTheme}
+              className="w-full flex items-center justify-between px-3 py-2.5 rounded-xl bg-muted/60 border border-border hover:border-indigo-400/40 transition-all group"
+            >
+              <div className="flex items-center gap-2">
+                {theme === "dark" ? (
+                  <Moon className="h-4 w-4 text-indigo-400" />
+                ) : (
+                  <Sun className="h-4 w-4 text-amber-500" />
+                )}
+                <span className="text-xs font-semibold text-foreground">
+                  {theme === "dark" ? "Dark Mode" : "Light Mode"}
+                </span>
+              </div>
+              <div className={`relative w-10 h-5 rounded-full transition-colors ${theme === "dark" ? "bg-indigo-600" : "bg-slate-300"}`}>
+                <div className={`absolute top-0.5 h-4 w-4 rounded-full bg-white shadow-sm transition-transform ${theme === "dark" ? "translate-x-5" : "translate-x-0.5"}`} />
+              </div>
+            </button>
+          </div>
+
+          {/* Navigation */}
+          <nav className="flex flex-col space-y-0.5">
             {navItems.map((item) => {
               const Icon = item.icon
               const isActive = pathname === item.path
@@ -82,39 +94,45 @@ export function Sidebar({ isOpen, onClose }) {
                 <Link
                   key={item.path}
                   href={item.path}
-                  onClick={() => { if (onClose) onClose() }}
-                  className={`flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition-all ${
-                    isActive 
-                      ? "bg-emerald-50 text-emerald-700 border border-emerald-100 shadow-sm" 
-                      : "text-slate-500 hover:bg-slate-100 hover:text-slate-900 border border-transparent"
+                  onClick={() => onClose?.()}
+                  className={`flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all ${
+                    isActive
+                      ? "bg-gradient-to-r from-indigo-500/10 to-violet-500/10 text-indigo-600 dark:text-indigo-300 border border-indigo-200/50 dark:border-indigo-700/50 shadow-sm"
+                      : "text-muted-foreground hover:bg-muted hover:text-foreground border border-transparent"
                   }`}
                 >
-                  <Icon className={`h-4.5 w-4.5 ${isActive ? "text-emerald-600" : "text-slate-400"}`} />
+                  <Icon className={`h-4 w-4 ${isActive ? "text-indigo-500" : "text-muted-foreground"}`} />
                   <span>{item.name}</span>
+                  {isActive && (
+                    <span className="ml-auto h-1.5 w-1.5 rounded-full bg-indigo-500 animate-pulse" />
+                  )}
                 </Link>
               )
             })}
           </nav>
         </div>
 
-        {/* Sidebar Footer */}
-        <div className="border-t border-slate-100 pt-4 flex flex-col space-y-2">
-          <button 
+        {/* Footer */}
+        <div className="border-t border-border p-4 space-y-2">
+          <button
             type="button"
             onClick={handleLogout}
-            className="flex items-center space-x-3 px-3 py-2 text-red-600 hover:bg-red-50 hover:text-red-700 rounded-lg text-sm font-medium transition-all cursor-pointer border border-transparent hover:border-red-100 mb-1 shadow-sm"
+            className="w-full flex items-center gap-3 px-3 py-2.5 text-red-500 hover:bg-red-50 dark:hover:bg-red-950/30 rounded-xl text-sm font-medium transition-all border border-transparent hover:border-red-200 dark:hover:border-red-800/50"
           >
-            <LogOut className="h-4.5 w-4.5" />
-            <span>Logout Portal</span>
+            <LogOut className="h-4 w-4" />
+            <span>Sign Out</span>
           </button>
-          <div className="flex items-center space-x-2 px-2 text-slate-500">
-            <div className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-[10px] font-mono font-bold tracking-wide uppercase">OCR SYNC: ONLINE</span>
+          <div className="flex items-center gap-2 px-2">
+            <Sparkles className="h-3 w-3 text-indigo-400" />
+            <span className="text-[10px] font-mono font-bold tracking-wide uppercase text-muted-foreground">
+              AI Engine: Online
+            </span>
           </div>
-          <p className="text-[9px] font-mono text-slate-400/80 px-2">v1.1.0 (SQL Aggregations)</p>
+          <p className="text-[9px] font-mono text-muted-foreground/70 px-2">Parklytics AI v2.0</p>
         </div>
       </aside>
     </>
   )
 }
+
 export default Sidebar

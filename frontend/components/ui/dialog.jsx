@@ -25,7 +25,7 @@ export function Dialog({ open, onClose, children }) {
         onClick={onClose}
       />
       {/* Dialog Wrapper */}
-      <div className="relative w-full max-w-lg rounded-lg border border-border bg-card p-6 shadow-lg z-10 transition-all transform scale-100">
+      <div className="relative w-full max-w-lg rounded-2xl border border-border bg-card p-6 shadow-2xl shadow-black/20 z-10">
         {children}
       </div>
     </div>
